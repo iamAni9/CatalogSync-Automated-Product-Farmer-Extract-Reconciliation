@@ -1,6 +1,6 @@
 # CatalogSync — Automated Product Catalogue & Farmer Extract Reconciliation
 
-> **Live Application URL:** [`https://your-catalogsync-app-url.example.com`](https://your-catalogsync-app-url.example.com) *(Replace this dummy URL with your deployed application link)*
+> **Live Application URL:** [`https://catalogsync.convoply.online/`](https://catalogsync.convoply.online/)
 
 **CatalogSync** is an automated, deterministic (100% algorithmic, non-AI) spreadsheet reconciliation tool that updates an existing **Product Catalogue Excel/CSV** using delivery and pricing data from a **Farmer Extract Excel/CSV**.
 
