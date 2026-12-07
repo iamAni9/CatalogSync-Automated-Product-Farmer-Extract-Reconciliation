@@ -1,0 +1,10 @@
+Product name,Product Category,Ordered Quantity,Delivered Qnty,Unit,Cost Price,Pack Size,Count of Pack,Sale Price,MRP
+"Cauliflower, 1 pc",Vegetables,4,4,Piece,38,1,4,55,55
+Palak,Leafy Vegetables,50,45,Bundle,25,1,45,29,30
+Yellow Capsicum,Vegetables,2,2,kg,150,0.25,8,55,55
+Lettuce Green,Salads,2,2,Bundle,33,1,2,45,45
+Mint Leaves,Leafy Vegetables,2,2,Bundle,23,1,2,35,35
+Raw Banana,Vegetables,5,4,Piece,16,1,4,21,25
+Papaya,Fruits,5,5,kg,45,1,5,55,55
+Beetroot Ooty,Vegetables,1.5,1.5,kg,90,0.5,3,59,60
+Rose Apple,Fruits,2,2,kg,150,0.25,8,45,50

@@ -1,0 +1,6 @@
+{
+  "name": "CatalogSync — Automated Product & Farmer Extract Reconciliation",
+  "description": "Automated catalogue reconciliation engine that matches farmer delivery extracts against product inventory, updates Sale Price, MRP, and Stock Quantity, flags ambiguous variants for review, and exports audit-ready Excel workbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

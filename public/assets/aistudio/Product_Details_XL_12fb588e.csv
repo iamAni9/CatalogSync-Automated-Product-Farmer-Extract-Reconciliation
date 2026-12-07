@@ -1,0 +1,815 @@
+product_id,parent_product_name,child_product_name,item_code,price,mrp_price,stock,quantity,unit,type,Category,Sub-category,Brand,Status
+MQ==,Desi Cow Fresh A2 Milk (देसी गाय दूध),आधा लीटर - Half Liter,SUDH1611927938028,60,60,9997553,500,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Nw==,Desi Cow Fresh A2 Milk (देसी गाय दूध),एक लीटर - One Liter,SUDH1611927973292,120,120,9999233,1,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Mzc=,Desi Cow Fresh A2 Milk (देसी गाय दूध),सवा लीटर - One liter and Two Fifty,SUDH1614590717503,150,150,9999921,1250,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Mzk=,Desi Cow Fresh A2 Milk (देसी गाय दूध),पौने लीटर - Seven Fifty ,SUDH1614590950927,90,90,9999990,750,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MjMz,Desi Cow Fresh A2 Milk (देसी गाय दूध),ढाई सौ - Two Fifty,SUDH1642262784640,40,40,99,250,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MzAw,Desi Cow Fresh A2 Milk (देसी गाय दूध),दो लीटर - Two Liter,SUDH1656614323085,239,240,9999824,2,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MzAy,Desi Cow Fresh A2 Milk (देसी गाय दूध),तीन लीटर - Three Liter,SUDH1656614498148,355,360,9999956,3,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+NTg3,Desi Cow Fresh A2 Milk (देसी गाय दूध),पांच लीटर - Five Liter,SUDH1685977178113,575,600,9999991,5,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MTM1NQ==,Desi Cow Fresh A2 Milk (देसी गाय दूध),ढाई लीटर - Two and Half Liter,SUDH1729347772769,295,300,9999936,2.5,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MTM2MA==,Desi Cow Fresh A2 Milk (देसी गाय दूध),डेढ़ - One and Half Liter,SUDH1730101371268,180,180,9999844,1.5,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Mg==,A2 Paneer - Traditional, दो सौ ,SUDH1611927381963,180,184,9999494,200,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+Mw==,A2 Paneer - Traditional, ढाई  सौ ,SUDH1611927460506,219,225,9999934,250,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+NA==,A2 Paneer - Traditional, तीन सौ ,SUDH1611927491643,259,270,9999896,300,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+Ng==,A2 Paneer - Traditional,आधा किलो,SUDH1611927541257,429,450,9999872,500,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTUz,A2 Paneer - Traditional, सौ ,SUDH1626866210645,90,90,9999996,100,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+NzA5,A2 Paneer - Traditional,एक किलो (Discounted),SUDH1702288603939,799,900,9999985,1,kg,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+OA==,Aman Rice (Naturally Grown),-,SUDH1612352716272,95,95,10,1,kg,simple_product,Not Used,Not Used,Not Used Brand,Enabled
+OQ==,Ragi Flour (Natural),आधा किलो=>,SUDH1612430252135,45,50,13,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTE=,Besan - Natural,आधा किलो=>,SUDH1612430497477,105,110,8,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTM=,Brown Chana - Natural,आधा किलो=>,SUDH1612430663102,80,80,13,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTU=,Millet Flours (Unpolished Natural Millets),Little,SUDH1612431497758,80,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY=,Millet Flours (Unpolished Natural Millets),Foxtail,SUDH1612431594939,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc=,Millet Flours (Unpolished Natural Millets),Kodo,SUDH1612431690617,80,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg=,Millet Flours (Unpolished Natural Millets),Brown Top,SUDH1612431859467,80,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk=,Millet Flours (Unpolished Natural Millets),Barnyard,SUDH1612431891752,80,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjY=,Millet Flours (Unpolished Natural Millets),Mixed,SUDH1612437441869,90,90,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE0,Millet Flours (Unpolished Natural Millets),Mixed (1 kg),SUDH1622252180216,180,180,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjA=,Millets,Little,SUDH1612437110987,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjE=,Millets,Foxtail,SUDH1612437172030,60,60,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjI=,Millets,Barnyard,SUDH1612437195646,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjM=,Millets,Browntop,SUDH1612437223294,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjQ=,Millets,Kodo,SUDH1612437252281,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjU=,Millets,Each 5 Millets (500gm),SUDH1612437363621,320,320,10,2500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg=,Fig (Natural),-,SUDH1613398898316,120,120,10,1,Piece,simple_product,Not Used,Not Used,Not Used Brand,Enabled
+MjE5,Wild Forest Honey - Himalayan Ranges,  सात सौ ,SUDH1637936628027,520,555,15,700,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+NDY1,Flame Grapes (Seedless) - Zero Residue,एक किलो,SUDH1739458195164,269,300,962,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzI3,Flame Grapes (Seedless) - Zero Residue,आधा किलो ,SUDH1739458196905,149,150,992,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc3MA==,Flame Grapes (Seedless) - Zero Residue,दो किलो (DISCOUNTED),SUDH1768129581882,519,600,998,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MzQ=,Coconut Oil - Cold Press (Refund on Glass jar return),आधा लीटर(In Glass Jar) (30 rs Refund),SUDH1614147591134,280,280,0,500,ml,child_product,Groceries,Oils,Sudh Desi,Enabled
+MzU=,Groundnut Oil - Cold Press,एक लीटर  (Rs.40 refund on glass jar returned),SUDH1614149887146,379,380,19,1,ltr,child_product,Groceries,Oils,Sudh Desi,Enabled
+NDA=,Crimson Grapes - Seedless (Natural),एक किलो =>,SUDH1616396106592,240,240,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDE=,Crimson Grapes - Seedless (Natural),आधा किलो=>,SUDH1616396153777,120,120,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDM=,Alphonso - Ratnagiri (Hafoos),एक दर्जन,SUDH1616398531812,1500,1500,10,12,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDY=,Grapes - Seedless (Natural) - Super Sonaka,एक किलो =>,SUDH1617071020257,230,230,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDc=,Grapes - Seedless (Natural) - Super Sonaka,आधा किलो=>,SUDH1617071103042,115,115,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDg=,Hapus / Alphanso Mango - Devgad (31st March Onwards) - Natural,छह ==> ,SUDH1712244501430,920,960,10,6,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDk=,Hapus / Alphanso Mango - Devgad (31st March Onwards) - Natural,आठ ==>,SUDH1617117907310,1200,1280,10,8,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTA=,Hapus / Alphanso Mango - Devgad (31st March Onwards) - Natural,दस ==>,SUDH1617118023884,1500,1600,10,10,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTE=,Hapus / Alphanso Mango - Devgad (31st March Onwards) - Natural,एक दर्जन ==>,SUDH1617118086949,1800,1920,10,12,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODE2,Hapus / Alphanso Mango - Devgad (31st March Onwards) - Natural,तीन==>,SUDH1715520968645,480,480,10,3,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjM=,Lemon (Gaja Nimma) - Natural (Bigger)(Tues_Fri),30-60 gm,SUDH1617201704867,45,45,7,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njc=,Bajra - Pearl Millet - Naturally Grown,आधा किलो=>,SUDH1617848344254,60,60,11,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+NzA=,Atta - Bansi and Kudarat Wheat (Desi variety Naturally grown),पांच किलो=>,SUDH1617958222646,421,421,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NzM=,Toor (Arhar) Daal - Unpolished - Natural,आधा किलो ,SUDH1618284265410,130,130,96,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+NzQ=,Chana Daal - Natural,एक किलो=>,SUDH1618284546879,160,160,10,1,kg,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+NzU=,Chana Daal - Natural,आधा किलो=>,SUDH1618284575843,80,80,39,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+NzY=,Indryani Rice (Aromatic) - Naturally Grown,एक किलो =>,SUDH1643011933871,125,125,7,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+ODY=,Ghee - (Desi A2 Bilona),एक लीटर ,SUDH1620041086463,2290,2400,10,1,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+ODc=,Ghee - (Desi A2 Bilona),आधा लीटर,SUDH1620041165734,1170,1200,10,500,ml,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+ODg=,Ghee - (Desi A2 Bilona),ढाई सौ,SUDH1620041209323,590,600,10,250,ml,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjMx,Ghee - (Desi A2 Bilona),  ,SUDH1640956396959,270,270,10,110,ml,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+OTM=,Belgaum Basmati Rice - Agnihotra Homa Organic,एक किलो,SUDH1620111054972,178,180,1,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+Mzc4,Set A2 Curd/Dahi (In Glass Jar),ढाई सौ ग्राम - Rs.25 refund on glass jar return,SUDH1668504157117,72,72,9999766,250,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+Mzc5,Set A2 Curd/Dahi (In Glass Jar),  आधा किलो - Rs.30 refund on glass jar return,SUDH1668504284254,125,125,9999861,500,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+OTk=,Sesame Oil (Cold Pressed),आधा लीटर (NO Glass Jar),SUDH1620309345101,225,225,0,500,ml,child_product,Groceries,Oils,Sudh Desi,Enabled
+11,Drumstick - Natural ,ढाई सौ ग्राम ,11000,39,40,4,250,gm,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+22,Rose Apple/Panneer - Natural,आधा किलो,22000,145,150,0,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+23,Rose Apple/Panneer - Natural,एक किलो,22001,279,300,10,1,kg,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTEx,Green Moong Split (with Skin) - Natural,आधा किलो,SUDH1621848315338,110,110,20,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+31,Bottle Gourd/Lauki/ (Long)     ,Approx 500 - 600  gm,22002,39,40,0,1,Piece,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+MTE1,Jau (Barley) Atta - Natural ,आधा किलो,SUDH1622562322193,50,50,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTE2,Jau (Barley) Atta - Natural ,एक किलो,SUDH1622562347142,100,100,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTI4,Jau (Barley) Atta - Natural ,एक किलो,SUDH1622868703845,25,25,10,205,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTE4,Badami Mango - Natural  (Rs 799 / 5 kg),एक किलो,SUDH1685107895438,190,200,0,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTE5,Badami Mango - Natural  (Rs 799 / 5 kg),पाँच किलो (DISCOUNTED),SUDH1717731931090,799,800,0,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+4,Water Apple - Natural,Red,22003,45,50,1,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTIz,Baiganapalle Mango - Natural (699 rs / 5 kg),एक किलो ,SUDH1717732018710,185,185,3,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTMw,Snake Gourd - Natural (Tue-Fri),आधा किलो,SUDH1623477702742,34,35,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjU=,Mango ( Dasheri ) - Natural,-,SUDH1623589274264,150,150,10,1,kg,simple_product,Not Used,Not Used,Sudh Desi,Enabled
+MTM3,Dry Chilli (Guntur) - Natural (Sun Dried),दो सौ,SUDH1674657597147,95,100,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM4,Dry Chilli (Guntur) - Natural (Sun Dried),सौ,SUDH1738157419392,48,50,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ3OQ==,Dry Chilli (Guntur) - Natural (Sun Dried),आधा किलो ,SUDH1674657890662,240,250,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQw,Bansi / Kudarat (Desi Wheat) - Dalia,आधा किलो ,SUDH1624023972789,45,45,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTQx,Bansi / Kudarat (Desi Wheat) - Dalia,एक किलो,SUDH1624023999864,90,90,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTQ1,Langda - Malda, एक किलो,SUDH1624523878680,195,200,4,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTQ3,Chaunsa - Mango (Varanasi),एक किलो ,SUDH1625129002836,170,170,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTQ4,Chaunsa - Mango (Varanasi),तीन किलो,SUDH1625129043005,500,500,10,3,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+5,Palak / Spinach - Natural,-,22004,29,30,990,1,Bundle,simple_product,Veggies & Fruits,Leafy Vegetables,Sudh Desi,Enabled
+MTU4,Vermicompost, एक किलो,SUDH1628360768723,28,28,0,1,kg,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+MzU2,Vermicompost,पाँच किलो ,SUDH1665563795093,135,140,0,5,kg,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+MzU3,Vermicompost,दस किलो,SUDH1665563903464,260,280,0,10,kg,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+NjI0,Vermicompost,पच्चीस किलो,SUDH1690685680724,650,700,0,25,kg,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+6,Banana Flower, ,22005,27,29,1,1,Piece,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+MTYx,Black Mustard Oil - Wooden Cold Pressed,Rs.40 refund on glass jar returned),SUDH1629710566931,420,420,14,1,ltr,child_product,Groceries,Oils,Sudh Desi,Enabled
+MTYy,Black Mustard Oil - Wooden Cold Pressed,Rs.30 refund on glass jar return,SUDH1629710635856,220,220,27,500,ml,child_product,Groceries,Oils,Sudh Desi,Enabled
+MjExNA==,Black Mustard Oil - Wooden Cold Pressed,पाँच लीटर ,SUDH1794492777587,1880,1900,5,5,ltr,child_product,Groceries,Oils,Sudh Desi,Enabled
+MTY0,Mustard Seed (Natural), ,SUDH1629710925832,50,65,2,200,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MjA1NQ==,Mustard Seed (Natural),     ,SUDH1784814743129,150,170,17,500,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MjEwMQ==,Desi Jaggery Bucket (Native Sugarcane) - Natural,Regular Use,SUDH1792767043521,169,170,0,1,kg,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+ODU=,Havan Kund (Heavy Copper) Agnihotra,-,SUDH1629970064557,1250,1300,8,1,Piece,simple_product,Puja (Prayer) Samagri,Puja (Prayer) Samagri,Sudh Desi,Enabled
+MTc2,Moong Daal - Natural,आधा किलो ,SUDH1630650918406,98,98,19,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+MTc4,Desi Green Moong - Natural,आधा किलो,SUDH1630651210662,125,130,94,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MjI2,Karpooravalli Banana - Natural,आधा किलो,22006,59,65,6,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTgz,Local Avocado (Butter Fruit) - Natural,आधा किलो,22007,139,140,3,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTg1,Guava - Safeda (Prayagraj/Allahabad) - Natural, एक  किलो ,22008,110,110,10,1,kg,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTk0,Kale (leaf Cabbage) - Natural., ,SUDH1633168951956,39,40,100,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk5,Red Pumpkin - Kaddu - Bhopla - Natural, ,SUDH1635214603114,25,25,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjAw,Red Pumpkin - Kaddu - Bhopla - Natural, ,SUDH1635214654864,50,50,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjI3,Red Pumpkin - Kaddu - Bhopla - Natural,  ,SUDH1638973693666,2.5,2.5,10,50,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjAz,Panchagavya Diya - Deep - Desi Cow Based (2 inch),Just Diya (24),SUDH1635751575642,190,200,10,24,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjA0,Panchagavya Diya - Deep - Desi Cow Based (2 inch),Just Diya (12),SUDH1635751574903,100,100,10,12,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjA1,Panchagavya Diya - Deep - Desi Cow Based (2 inch),Desi Cow Ghee Diya (24),SUDH1635751676063,300,300,10,24,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjEx,Bottle Gourd / Lauki (Desi/Native) - Natural, ,SUDH1637031586183,60,60,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjEy,Bottle Gourd / Lauki (Desi/Native) - Natural,  ,SUDH1637031787288,3,3,10,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjE0,Kodo Millet Muruku - Natural Ingredients,  ,SUDH1637464123786,125,125,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjE1,Mixture - Natural Ingradients,  ,SUDH1637464332839,115,115,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjE2,Roasted Masala Peanuts - Natural Ingredients,  ,SUDH1637464675636,105,105,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjE3,Peanut/Jaggery Laddoo -  Natural Ingredients,  ,SUDH1637598204145,104,104,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjIw,Strawberry - Certified Organic ,480-500 gm box,SUDH1638602144100,449,470,11,485,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjIx,Fig/Anjeer (Turkey Brown) - Natural,Half Kilo,SUDH1638602571733,210,210,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjMw,Tender Coriander Leaves - Natural,  ,SUDH1639393931484,70,70,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjMy,Semi Liquid Palm Jaggery - (From Jharkhand) - Traditionally processed, ,SUDH1641037560748,125,125,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjM0,Makhana (Fox Nuts) - From Darbhanga , ,SUDH1642426715269,250,250,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjM1,A2 Mozzarella Cheese - Eropean style Traditionally made,  दो सौ ,SUDH1642929368276,195,220,7,200,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjM2,A2 Mozzarella Cheese - Eropean style Traditionally made,  सौ,SUDH1642929455006,98,110,0,100,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjQw,Badi - From Bihar (Traditionally Made),  ,SUDH1643290454543,90,90,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjQx,Papad - Traditionally Made (From Bihar),  ,SUDH1643290644455,80,80,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjQz,A2 Buttermilk - Bilona Vedic Method,एक लीटर (Rs.40 refund on glass jar return),SUDH1643811386588,95,95,9970,1,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTk2MA==,A2 Buttermilk - Bilona Vedic Method,पाँच लीटर (DISCOUNTED),SUDH1773467473581,260,280,99999,5,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTk2MQ==,A2 Buttermilk - Bilona Vedic Method,दस लीटर (DISCOUNTED),SUDH1773467470506,450,560,0,10,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjQ3,Guava (G-Vilas) - Naturally Grown,  आधा किलो ,SUDH1644890601478,65,65,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Nzkw,Guava (G-Vilas) - Naturally Grown,एक किलो,SUDH1712125833074,120,130,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjUw,Cow Dung Cake - Indian Breed Cow,  ,SUDH1645799272143,30,30,10,5,Piece,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjUx,Jaggery Powder - Agnihotra Homa Organic,आधा किलो ,SUDH1711707858181,95,95,1,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MjUy,Jaggery Granules - Agnihotra Homa Organic,आधा किलो,SUDH1711707958449,98,98,77,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MjU4,Butter (Makkhan) (DISCOUNTED) - (Rs25 refund with glass jar return),सौ ग्राम ,SUDH1647594597051,134,165,2,100,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjY1,Mishti Dahi (Sweet Curd) (Made from A2 Milk),दो सौ ग्राम (IN mud pot),SUDH1648485115110,72,72,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjY3,Thompson Seedless Grapes - Zero Residue Certified,एक किलो =>,SUDH1648912848988,150,150,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MjY4,Thompson Seedless Grapes - Zero Residue Certified,आधा किलो ->,SUDH1649180529115,80,80,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjcx,Rasagoolla - A2 Milk Chhena/Paneer (25 rs refund on Glass Jar),पाँच ,SUDH1650033079659,140,140,10,7,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+Mjcy,Turmeric Powder - Agnihotra Homa Organic (Sun Dried / Cold Pressed),दो सौ =>,SUDH1651051224445,115,120,116,200,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+Mjcz,Gulab Jamun - A2 Milk Khova (Rs25 refund with glass jar return),पाँच ,SUDH1651064999873,175,175,10,5,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mjc0,Cherry - Fresh/Natural,500-550gm,SUDH1652446488213,490,490,10,1,Punnet,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzA0,Kalimuch Chinnor Native Rice - Natural (GI Tag),एक किलो ,SUDH1657151946575,125,125,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mjc3,Gajvili Rice - Natural,एक किलो,SUDH1652799269364,125,125,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjc4,Gajvili Rice - Natural,पाँच किलो ,SUDH1652799317908,580,580,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjgw,Cherries and Peach (Shimla Fruits - Combo) - Organic,1.25kg - Cherry-Peach- Each One Punnet,1653036029,780,780,10,2,Punnet,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzIx,आटा Atta/Wheat Flour (Khapli/Emmer) - Natural (Low Gluten),एक किलो ,SUDH1714382490504,145,145,1,1,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+Mjgz,Peach - Organic (From Shimla),पूननेट ,SUDH1653568578748,330,330,10,1,Punnet,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjg0,Malda (From West Bengal) (DISCOUNTED),एक किलो,SUDH1653984363289,199,230,17,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+Mjg1,Malda (From West Bengal) (DISCOUNTED),  दो किलो ,SUDH1653984977468,389,460,100,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+Mjg2,Malda (From West Bengal) (DISCOUNTED),पाँच किलो,SUDH1653985034986,979,1150,99,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+Mjg3,Mallika Mango - Natural (699 rs / 5 kg),एक किलो,SUDH1685767518812,175,200,12,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTcy,Mallika Mango - Natural (699 rs / 5 kg),पाँच किलो (DISCOUNTED),SUDH1685106941056,699,1000,100,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTcz,Mallika Mango - Natural (699 rs / 5 kg), दो किलो ,SUDH1685767517314,345,400,100,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+Mjkw,Desahri (Mango) - Organic - Delivery 19 to 22 June,एक  किलो ,SUDH1655208165528,250,250,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjkx,Desahri (Mango) - Organic - Delivery 19 to 22 June,दो किलो ,SUDH1655208186610,480,480,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjky,Desahri (Mango) - Organic - Delivery 19 to 22 June,पाँच किलो ,SUDH1655208216291,1150,1150,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mjk2,Desahri (Mango) - Organic - Delivery 19 to 22 June,500 gm,SUDH1655894239860,130,130,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzA2,Wheat/Gehun (Khapli/Emmer) - Natural - Low Gluten,पाँच किलो ,SUDH1657263737090,650,675,10,5,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MzA3,Wheat/Gehun (Khapli/Emmer) - Natural - Low Gluten,एक किलो ,SUDH1657263756947,135,135,10,1,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTM0NQ==,Wheat/Gehun (Khapli/Emmer) - Natural - Low Gluten,दो किलो ,SUDH1727619752403,265,270,10,2,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MzA4,3 Feet High Wooden Sculpture-Hand Carved ,3 ft tall,SUDH1657702030985,3500,3500,10,1,Piece,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzEx,Prune Plum - Organic (Shimla),650-700 gm,SUDH1659077618616,390,390,10,1,Punnet,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzE0,Jayfal / Nutmeg - Freshly Sun Dried - Natural, पचास ,SUDH1660467432792,90,90,14,50,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MzE2,Single Desi Cow Fresh A2 Milk (एक देशी गाय का दूध),आधा लीटर,SUDH1660476081270,73,73,99713,500,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MzE3,Single Desi Cow Fresh A2 Milk (एक देशी गाय का दूध),एक लीटर,SUDH1660476122042,145,145,99885,1,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Mzgx,Single Desi Cow Fresh A2 Milk (एक देशी गाय का दूध),सवा लीटर,SUDH1711354297256,185,185,99959,1.25,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+Nzc2,Single Desi Cow Fresh A2 Milk (एक देशी गाय का दूध),ढाई सौ,SUDH1669081999599,42,42,9994,250,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MTE2Ng==,Single Desi Cow Fresh A2 Milk (एक देशी गाय का दूध),पौने लीटर ,SUDH1724245612678,109,109,9989,750,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MzIz,Javitri (Mace) - Natural,बीस ग्राम ,SUDH1661093475096,80,80,10,20,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzI0,Jaggery/bella liquid (Desi/Sugarcane),आधा लीटर ,SUDH1661406988300,129,130,7,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MzI3,Black Pepper - काली मिर्च,  ,SUDH1662284534990,85,85,5,50,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MzI4,Cardamom - इलाइची,पच्चीस ग्राम,SUDH1662285160198,63,63,10,25,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MzMy,Ambe Mohar Rice (Aromatic) - Desi - Natural,एक किलो ,SUDH1663395413,155,160,17,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MzM1,Daal Combo - Natural,Toor-Moong-Chana-2kg-->,SUDH1663396584284,387,387,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzQz,Rajapuri Bananas (Desi) - Naturally Grown / Naturally Ripen,आधा किलो,SUDH1663746782,55,55,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzQ0,Rajapuri Bananas (Desi) - Naturally Grown / Naturally Ripen,एक किलो,SUDH1663746783,105,105,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzUw,Fruits Basket - Naturally Grown, दो किलो,SUDH1664178627105,300,350,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzUx,Fruits and Veges Basket - Naturally Grown,  ,SUDH1664179096071,400,453.75,10,3,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MzUz,Rava/Suji (Khapli/Emmer Wheat) - Natural,आधा किलो,SUDH1665323062686,95,95,7,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+MzY0,Desi / Native Tomatoes., आधा किलो =>,SUDH1762395004801,25,25,87,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MzY1,Desi / Native Tomatoes.,एक किलो =>,SUDH1665739381022,45,50,98,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTkwMw==,Desi / Native Tomatoes.,दो किलो ,SUDH1771658034014,85,100,100,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTkwNA==,Desi / Native Tomatoes.,तीन किलो ,SUDH1771658071695,119,150,100,3,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MzY5,Vegetable Basket - Natural,One Pack,SUDH1666361736457,160,175,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Mzcz,"Chilli Powder (Guntur, Byadagi, C4) - Natural",दो सौ ,SUDH1667202229197,120,120,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mzc0,"Chilli Powder (Guntur, Byadagi, C4) - Natural",सौ ग्राम,SUDH1667377011379,65,65,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mzc1,"Chilli Powder (Guntur, Byadagi, C4) - Natural",एक किलो,SUDH1667377090034,570,570,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mzc3,"Chilli Powder (Guntur, Byadagi, C4) - Natural",आधा किलो,SUDH1668411794250,290,290,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Mzk2,Rocket/Arugula Leaves - (Day After Delivery), ,SUDH1712134187385,29,35,1001,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDE0,A2 Milk Rabdi/Rabri (Rs25 return on glass jar return),दो सौ पचास ग्राम ,SUDH1671549502732,215,215,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDIw,Desi Jaggery Candy/Gatta/Lattho,सौ,SUDH1671637132914,60,60,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDIy,Gongura Leaves - Natural (Tue-Fri),  ,SUDH1713340909406,29,30,0,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDI3,A2 Milk Barfi,A2 Milk Barfi (Rs.30 refund on glass jar return),SUDH1672070705008,280,280,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDY0,A2 Milk Barfi,A2 Milk Barfi (Rs.40 refund on glass jar return),SUDH1674798698198,664,664,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTE1,Moong Sprouts,Moong Sprouts,SUDH1680859163835,45,45,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDM0,Charcoal Soap For Deep Pore Cleansing and Flawless Skin,सौ ग्राम,SUDH1672314767469,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDM1,Divine Sandal Soap - For a Stimulating and Calming Bath,सौ ग्राम,SUDH1672315078453,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDM2,Kesar Gulab Soap For a Radiant and Smooth Skin,सौ ग्राम,SUDH1672315240325,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDM3,Kumkumadi Face Wash Soap Bar Saffron and Jasmine,सौ ग्राम,SUDH1672315631534,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDM4,Neem Tulsi Handmade Soap- The purifying and rejuvenating essence,सौ ग्राम,SUDH1672316200426,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDM5,Aloe Neem Tea Tree Soap With Healing and Soothing Oils,सौ ग्राम,SUDH1672316369941,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQw,Salem Sanna (Unpolished) Rice - Natural,दस किलो,SUDH1672649694298,1150,1150,10,10,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQx,Salem Sanna (Unpolished) Rice - Natural,पाँच किलो ,SUDH1672649727507,580,580,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQy,Salem Sanna (Unpolished) Rice - Natural,एक किलो ,SUDH1672649728423,120,120,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQz,RNR (40% Polished) Rice - Natural,दस किलो,SUDH1672660042,1150,1150,10,10,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQ0,RNR (40% Polished) Rice - Natural,पाँच किलो ,SUDH1672660043,580,580,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQ1,RNR (40% Polished) Rice - Natural,एक किलो ,SUDH1672660044,120,120,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDQ4,Sudh Desi Stainless Steel Container (with measurement marking), ,SUDH1672825709721,250,250,8,1,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+NjY4,Sudh Desi Stainless Steel Container (with measurement marking), ,SUDH1696507339097,230,230,9,500,ml,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+NjY5,Sudh Desi Stainless Steel Container (with measurement marking), ,SUDH1696507361961,290,300,8,2,ltr,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+NDU2,Patali Gud (Palm Jaggery) - From West Bengal,750-780 gm approx,SUDH1673683519979,595,600,10,700,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDc0,Desi Carrot - Homa Certified Organic,एक किलो,SUDH1677281243,85,90,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDc1,Desi Carrot - Homa Certified Organic,आधा किलो,SUDH1677281244,45,45,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDgx,Thompson Seedless Grapes - Natural (From Jamkhandi),एक किलो,SUDH1678431071243,210,210,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NDg2,Olive Rose Handmade Soap- For a Luxurious and Relaxing Bath,सौ ग्राम,SUDH1678457036751,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDg3,Almond Rose Handmade Soap- Pure Elixir of Youth from Nature,सौ ग्राम,SUDH1678457265207,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDg4,Daily Skin Detox Soap Inspired by Ayurveda,सौ ग्राम,SUDH1678457568402,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDg5,Vibhuti Face and Body Soap,सौ ग्राम,SUDH1678457862846,150,160,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NDkw,Kesar Badam Soap For A Royal Glow,सौ ग्राम,SUDH1678458051263,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTA3,Cocopeat - Soil Conditioner, एक किलो,SUDH1680612049827,28,28,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTA4,Cocopeat - Soil Conditioner,पाँच किलो ,SUDH1680612050764,125,140,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTA5,Cocopeat - Soil Conditioner,दस किलो,SUDH1680612052530,235,280,10,10,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzAx,Cocopeat - Soil Conditioner, ,SUDH1700221607551,580,700,10,25,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTEw,Neev Soap Combo,सौ ग्राम,SUDH1680694651,120,130,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTEx,Desi Black Chana - Natural,आधा किलो,SUDH1680786646,95,95,71,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+NTEz,Cowpea (Black Eye Bean) - Natural (Alasande Kalu),Red ,SUDH1680845421906,95,95,19,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+NTE0,Cowpea (Black Eye Bean) - Natural (Alasande Kalu),White,SUDH1680845413423,90,90,18,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+NTE2,Toor (Arhar) Daal (Hand Pounded) - Natural,एक किलो =>,SUDH1681137734735,265,265,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTE3,Toor (Arhar) Daal (Hand Pounded) - Natural,आधा किलो=>,SUDH1681137736202,135,135,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NTI3,A2 Milkcake (Rs30 refund on glass jar return),दो सौ ग्राम (Rs.30 refund with glass jar return),SUDH1682438820634,280,280,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTI4,A2 Milkcake (Rs30 refund on glass jar return),आधा किलो (Rs.40 refund with glass jar return),SUDH1682481636808,660,660,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTM3,Jeera (Cumin Seed) - जीरा,सौ ग्राम,SUDH1684073615189,88,88,80,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+NTM4,Methi (Fenugreek Seed) - मेथी ,सौ ग्राम ,SUDH1684073942374,32,32,23,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+NTM5,Til (Sesame Seed) - (Unpolished),सौ ग्राम,SUDH1684074363233,45,45,19,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+NTQz,Kabuli Chana - Natural,आधा किलो,SUDH1684074957155,165,170,9,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+NTQ1,Multi Grain आटा Atta/Whole Flour (Khapli/Emmer 58-42) Ratio ,एक किलो ,SUDH1687100241398,165,165,5,1,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+NTU2,A2 Size Mango (Baiganapalle) - Natural copy,एक किलो,SUDH1684474991,145,150,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTU3,A2 Size Mango (Baiganapalle) - Natural copy,दो किलो,SUDH1684474992,285,300,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTU4,A2 Size Mango (Baiganapalle) - Natural copy,पाँच किलो,SUDH1684474993,710,750,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NTY0,Imam Pasand/Himayat Mango - Natural,एक किलो ,SUDH1684483543760,320,320,4,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTcw,Copra (Dry Coconut),दो सौ,SUDH1685021286821,109,110,5,200,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+NTc2,Dasahri Mango - (From Sarjapur) (Rs 799 / 5 kg),एक किलो ,SUDH1750922011847,185,190,1,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTc3,Dasahri Mango - (From Sarjapur) (Rs 799 / 5 kg), दो किलो ,SUDH1750922010804,370,380,19,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTc4,Dasahri Mango - (From Sarjapur) (Rs 799 / 5 kg),पाँच  किलो,SUDH1750922013490,799,850,10,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTgw,Mango Basket - Mixed Varieties,पाँच किलो ,SUDH1685108766398,950,1000,986,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTgx,Sattu - Roasted Chana Flour - Natural,आधा किलो,SUDH1685167558474,125,125,0,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+NTgz,Desi Sorghum/Jowar Flour - Natural,आधा किलो,SUDH1685167715413,80,80,35,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+NTg1,Raspuri Mangoes - Natural ,एक किलो,SUDH1685808482548,150,200,9,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MjAzOQ==,Raspuri Mangoes - Natural ,पाँच किलो ,SUDH1781451098910,699,750,1000,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+Mjg3,A2 Milk Kalaakand - (Rs25 refund on glass jar return),-,SUDH1685868769,245,245,10,1,gm,simple_product,Not Used,Not Used,Sudh Desi,Enabled
+NTky,Malgova Mango - Natural,एक किलो,SUDH1782965737811,249,320,0,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NTk1,Drumsticks Leaves (Moringa) - Natural, 1,SUDH1687522905195,30,30,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjAx,Bird Nest - Coconut Shell and Coir,Small Size,SUDH1688047326879,90,180,7,1,Piece,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+NjAy,Bird Nest - Coconut Shell and Coir,Medium Size,SUDH1688047547928,100,190,10,1,Piece,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+NjAz,Bird Nest - Coconut Shell and Coir,Large Size,SUDH1688047601912,110,220,10,1,Piece,child_product,For Eco-System,Eco-System,Sudh Desi,Enabled
+NjA0,Dhoop - Desi Cow Based,Ten Pieces,SUDH1688048312003,20,20,0,10,Piece,child_product,Puja (Prayer) Samagri,Puja (Prayer) Samagri,Sudh Desi,Enabled
+NjEz,Rumani Mango - Natural,एक किलो,SUDH1688458842641,185,190,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjE4,Chausa mango - Natural,एक किलो,SUDH1688710205307,155,199,33,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+NjE5,Desi Mangoes - Naturally grrown,एक किलो,SUDH1688951865005,80,80,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjIw,Desi Mangoes - Naturally grrown,पाँच  किलो,SUDH1688971879534,380,400,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjIx,Kasturi Neelam mangoes - Naturally grown,एक किलो,SUDH1689088801108,150,150,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjIy,Fajli mangoes - Natural,एक किलो,SUDH1689644638242,190,190,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjI2,Sugarcane, ,SUDH1692453678126,22,25,10,2,Piece,child_product,Festival Special,Festival,Sudh Desi,Enabled
+NjI3,Sonam Rice (Regular Use) - Semi-Polished,एक किलो ,SUDH1692691573204,89,90,24,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+NjMx,Acacia Flora Honey - Farm,  सात सौ ,SUDH1693054667317,445,445,10,700,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjMy,Acacia Flora Honey - Farm,ढाई सौ ,SUDH1693054668276,175,175,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjMz,Acacia Flora Honey - Farm,सौ ,SUDH1693054678588,85,85,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjM1,Jeera/Cumin Powder - Lightly Roasted,सौ ग्राम,SUDH1693280441570,98,98,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjM2,Coriander/Dhaniya Powder - Lightly Roasted,सौ ग्राम,SUDH1693280753875,55,55,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjM5,Neem Sticks/Datman - Natural Tooth brush,10 pcs,SUDH1693292219026,25,25,0,12,Piece,child_product,Personal Care,Personal Care,Sudh Desi,Enabled
+NjQ5,Masala A2 Buttermilk - Bilona Vedic Method,40 rs Refund on Glass jar return,SUDH1693752341,139,140,1000,1,ltr,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjUw,Masala A2 Buttermilk - Bilona Vedic Method,30 rs Refund on Glass jar return,SUDH1693752342,80,80,999,500,ml,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjUy,Durva Patra/Garike hullu - Naural, ,SUDH1693820102083,30,30,10,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjU3,A2 Khova Modak (with Desi Khand) - (Rs30 refund on glass jar return)- (Rs30 refund on glass jar return),दो सौ ग्राम,SUDH1694786804,285,285,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjYw,Balloon Vines/Heart Pea - Natural, ,SUDH1695279491331,30,30,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NjYz,Turmeric Stalks - Natural,3 stalks/bunch,SUDH1695627996452,55,55,10,1,Bundle,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NjY0,"Mix Sprouts (Radish, Fenugreek, Chana, Moong, Cowpea, Horse gram) ",  ,SUDH1695709295705,50,50,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njcw,Parsley - (Day After Delivery), ,22009,49,50,1,1,Bundle,child_product,Veggies & Fruits,Salads,Sudh Desi,Enabled
+Njc3,Snack Cucumber - Natural (From Ooty),आधा किलो,SUDH1698848036019,60,60,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njc4,Snack Cucumber - Natural (From Ooty),एक किलो,SUDH1698848054585,115,115,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njc5,Buffalo Milk Set Curd/Dahi (Refund on glass jar return),ढाई सौ ग्राम - Rs.25 refund on glass jar return,SUDH1699192753340,65,65,0,250,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+Njgw,Buffalo Milk Set Curd/Dahi (Refund on glass jar return),  आधा किलो - Rs.30 refund on glass jar return,SUDH1699192754175,110,110,3,500,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+Njgx,Chana Jhangri (Jhar) - Chickpea, ,SUDH1769524715578,49,50,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njg0,Kismis/Raisin (Flame Grapes) - Natural, दो सौ,SUDH1699514814050,145,150,41,200,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+Njg1,English Cucumber - Natural (Mon-Thur), आधा किलो ,SUDH1699282352873,45,45,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njg2,English Cucumber - Natural (Mon-Thur), एक किलो,SUDH1699282354148,85,90,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njkw,White Cucumber - Natural, आधा किलो ,SUDH1699770372,35,35,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njkx,White Cucumber - Natural, एक किलो,SUDH1699770373,70,70,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+Njky,Fresh  Groundnut - Natural (With Shell) (Tue-Fri),  एक किलो ,SUDH1699771027710,49,50,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njkz,Fresh  Groundnut - Natural (With Shell) (Tue-Fri),आधा किलो,SUDH1699771105844,59,60,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njk0,Karpooravalli Banana Stem, ,SUDH1699772322,30,30,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzA2,Moringa Powder/Drumstick leaves powder - Natural,सौ ग्राम,SUDH1701348180016,105,105,1,100,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+NzA3,Moringa Powder/Drumstick leaves powder - Natural,दो सौ ग्राम,SUDH1701348233529,205,210,10,200,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+NzEw,Ber fruit (Indian Jujube) - Natural,आधा किलो,SUDH1702450253287,115,120,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzEx,Ber fruit (Indian Jujube) - Natural,  ,SUDH1702450592901,60,60,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzEy,Grapefruit - Natural,एक किलो,SUDH1702626765801,70,70,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzEz,Grapefruit - Natural,दो किलो,SUDH1702626767450,130,140,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzE0,Green chana (with skin) - Natural,दो सौ ग्राम,SUDH1702909790873,95,95,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+NzE1,Raktashali Rice - Natural,एक किलो,SUDH1703078185914,145,150,2,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+NzE3,Atta / Wheat Flour (Sharbati) - Natural,पांच किलो,SUDH1703080649305,395,400,2,5,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTM0Mw==,Atta / Wheat Flour (Sharbati) - Natural,दो किलो ,SUDH1727619478726,165,170,5,2,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTM0NA==,Atta / Wheat Flour (Sharbati) - Natural,एक किलो ,SUDH1703080540383,85,85,1,1,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+NzIw,Katarni Chura/Poha (From Bhagalpur),आधा किलो,SUDH1705046620057,155,155,0,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+NzIy,Black Til (Sesame) Laddoo - Made with Desi Sugarcane Jaggery (30 rs refund on Glass jar return),दो सौ ग्राम,SUDH1705230146703,150,150,10,200,gm,child_product,Not Used,Not Used,,Enabled
+NzIz,Sona Masuri Rice - (Semi-Polished,एक किलो,SUDH1706320665013,119,120,5,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+NzI4,Rashbhari/Golden Berries/Cape Gooseberry - Natural, ,SUDH1706769313337,145,150,8,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzMz,Masoor Daal - Natural,आधा किलो,SUDH1707374072042,98,98,39,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+NzM2,Ramphal - Natural,आधा किलो,SUDH1707827152294,79,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQw,Green Grapes - Natural,एक किलो,SUDH1708233449809,270,290,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQx,Green Grapes - Natural,आधा किलो,SUDH1708233548662,145,145,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQz,Thompson Green Grapes - Natural,एक किलो,SUDH1708860041819,239,260,4,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQ2,Virgin Coconut oil (Rs25 refund with glass jar return), ,SUDH1708947336648,225,230,10,200,ml,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQ3,Misri Kand - From Bihar,आधा किलो ,SUDH1709108358167,85,85,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzQ4,Misri Kand - From Bihar,एक किलो,SUDH1709108380412,160,170,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+NzY3,Multi Flora Honey, ,SUDH1711430644834,520,550,13,700,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+NzY4,Multi Flora Honey,  ,SUDH1711254769,299,310,17,400,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+NzY5,Multi Flora Honey, ,SUDH1711254770,99,115,4,100,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+Nzcz,Raw Honey - Lychee Farm,  सात सौ ,SUDH1711255444,445,445,10,700,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Nzc0,Raw Honey - Lychee Farm,ढाई सौ ,SUDH1711255445,175,175,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Nzc1,Raw Honey - Lychee Farm,सौ ,SUDH1711255446,85,85,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Nzgw,"Dosa Batter - Natural (Stone Cold Press, Fermented)",एक किलो,SUDH1717409981749,95,95,99832,1,kg,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+ODMy,"Dosa Batter - Natural (Stone Cold Press, Fermented)",साढ़े सात सौ ग्राम,SUDH1715920451788,74,74,99965,750,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+Nzk0,Kalipatti Sapota Dry Flakes - Organic,सौ ग्राम,SUDH1713149249131,90,90,10,100,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+Nzk1,Kalipatti Sapota Milkshake/Sweetner Powder - Organic,सौ ग्राम,SUDH1713149879227,95,95,10,100,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+ODAx,Sharad black Seedless Grapes - Natural,आधा किलो,SUDH1713776572911,195,200,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODAy,Nariyal laddu/Coconut laddu (Rs30 refund with glass jar return),दो सौ ग्राम,SUDH1713778919677,105,105,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODAz,Coriander seeds - Natural,सौ ग्राम,SUDH1714453567129,50,50,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODA0,Desi Red Peanut - Natural,आधा किलो,SUDH1714570759675,110,110,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODA2,Desi Red Peanut - Natural,एक किलो,SUDH1714571085764,220,220,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODA1,Jaggery/Gud/Bella brick (Added nutmeg & cardamom),900gm,SUDH1714571046001,160,160,10,900,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODA3,Flaxseed / Tisi / Agase - Natural,सौ ग्राम,SUDH1714573089856,40,40,22,100,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+ODEw,Arai Keerai/Spleen Amaranth - Natural, ,SUDH1714996359082,25,25,10,1,Bundle,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODEz,Payari Mango - Natural (From Devgad) d, ,SUDH1715176139900,260,280,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODE0,Payari Mango - Natural (From Devgad) d, ,SUDH1715176179144,480,560,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODE1,Lalbar mangoes - Natural,एक किलो,SUDH1715504211344,230,230,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODI5,Lalbar mangoes - Natural,दो किलो,SUDH1715870347068,410,460,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODMw,Lalbar mangoes - Natural, पांच किलो,SUDH1715870406308,950,1150,10,5,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODIx,Hapus / Alphanso (Bit Pressed During Transport) Mango - Devgad (Natural),एक किलो ,SUDH1715665409448,280,600,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODI4,Amla Murabba - In House Made ,ढाई सौ (25 rs refund on Glass jar),SUDH1715671241318,145,145,10,250,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+ODMx,Rosemary/Gulmehendi Leaves - Natural ., ,SUDH1715917796004,40,40,10,25,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODM1,Butternut Squash - Natural,आधा किलो,SUDH1716187543458,40,40,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODM2,Sambhar Cucumber - Natural,आधा किलो,SUDH1716187825204,25,25,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODQ3,Sambhar Cucumber - Natural,एक किलो,SUDH1716793729022,45,50,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODM3,Idli Rice (Ponmani Gundu) - Natural,एक किलो,SUDH1716429348715,95,95,3,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+ODM4,Idli Rice (Ponmani Gundu) - Natural,दो किलो,SUDH1716429393048,185,190,9,2,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+ODM5,Idli Rice (Ponmani Gundu) - Natural, पांच किलो,SUDH1716429497757,450,475,8,5,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+ODQw,Cashew - Devgad (Traditional Chulha Used),सौ ग्राम ,SUDH1716450810,130,130,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODUy,Little Millet /Moraiyo - Natural,आधा किलो,SUDH1717079671544,85,85,5,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+ODU0,Kodo Millet/Kodra - Natural,आधा किलो,SUDH1717080243,85,85,13,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+ODU2,Barnyard Millet/Sanwa - Natural,आधा किलो,SUDH1717080253,95,95,44,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+ODU4,Foxtail Millet/Kangni - Natural,आधा किलो,SUDH1717152815,85,85,1,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+ODU5,Foxtail Millet/Kangni - Natural,एक किलो,SUDH1717152816,160,170,9,1,kg,child_product,Groceries,Millets,Sudh Desi,Enabled
+ODYz,A2 Masala Paneer - Traditionally Made,दो सौ,SUDH1717726337580,192,192,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODY0,A2 Masala Paneer - Traditionally Made, ढाई  सौ ,SUDH1717727897586,240,240,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODg3,Pesarattu or Moong Dosa Batter - Natural (Stone Cold Press),आधा किलो ,SUDH1718289507603,65,65,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODg4,Pesarattu or Moong Dosa Batter - Natural (Stone Cold Press),एक किलो ,SUDH1718289505888,125,130,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODkw,Sambhar Powder - By Shivaganga,सौ ग्राम,SUDH1718611607676,85,85,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODkx,Puliyogare Powder - By Shivaganga,सौ ग्राम,SUDH1718611688,80,80,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+ODkz,Cherry Fruit - From Kashmir,आधा किलो,SUDH1718612952004,280,280,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+ODk0,"Idli Batter - Natural (Stone Cold Press, Fermented)",एक किलो,SUDH1718672712,105,105,9944,1,kg,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+ODk1,"Idli Batter - Natural (Stone Cold Press, Fermented)",साढ़े सात सौ ग्राम,SUDH1718672713,82,82,99984,750,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+ODk5,Jardalu) Mango - Natural (From Bhagalpur),एक किलो ,SUDH1718803911,195,220,10000,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+OTAw,Jardalu) Mango - Natural (From Bhagalpur),दो किलो ,SUDH1718803912,385,440,100000,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+OTAx,Jardalu) Mango - Natural (From Bhagalpur),पाँच किलो,SUDH1718803913,950,1100,100000,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+OTAy,Jardalu) Mango - Natural (From Bhagalpur),दस किलो ,SUDH1718803914,1850,2200,100000,10,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+OTA1,Rajamudi Rice (Unpolished) - Natural,एक किलो,SUDH1719203574485,110,110,9,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+OTA4,Castor Oil - Cold Pressed/Natural (Rs25 refund on glass jar return),दो सौ पचास ग्राम ,1719205062,145,145,13,250,ml,child_product,Groceries,Oils,Sudh Desi,Enabled
+OTA5,Desi Khand/Raw Sugar - Natural,एक किलो,SUDH1719353344707,195,200,72,1,kg,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+OTEw,Desi Khand/Raw Sugar - Natural,आधा किलो,SUDH1719353368904,98,100,61,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+OTEx,Horse Gram - Natural,Red,SUDH1719460652955,85,85,0,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTUzOQ==,Horse Gram - Natural,Black,SUDH1747811822660,90,90,12,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+OTEy,Urad Dal (Black Gram)  - All varieties,Urad Split (NO Skin),SUDH1719464851312,120,120,18,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+OTE1,Urad Dal (Black Gram)  - All varieties,Urad Whole (With Skin),SUDH1719464700879,105,105,24,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+OTE2,Citron (Hirali Kayi) - Natural,आधा किलो,SUDH1719808757636,35,35,0,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTE5,Proso Millet/Chena - Natural,आधा किलो,SUDH1719845336579,85,85,10,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+OTIw,Curry leaf powder - Organic,पचास ग्राम,SUDH1719891973730,49,49,7,50,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+OTIx,Heena/Mehandi powder - Natural,सौ ग्राम,SUDH1719893108117,135,135,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTI3,Karaunda/Bengal-currants - Natural,Twofifty Gm,SUDH1720159828638,35,40,10,250,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTI5,Virgin Coconut Oil Soap - Handmade/Natural, ,SUDH1720161285865,120,120,10,80,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTMw,Aam Papad/Amawat (Chatpata) - Homemade, बीस ग्राम,SUDH1720189516173,20,20,10,20,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTYw,Aam Papad/Amawat (Chatpata) - Homemade, ,SUDH1721716604699,48,50,10,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTMz,Plum - Natural,आधा किलो,SUDH1720444207,150,150,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTM0,Plum - Natural,एक किलो,SUDH1720444430955,290,300,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTM1,Fresh Mehandi Leaves / Henna / Heena,सौ ग्राम,SUDH1720848680973,80,80,4,100,gm,child_product,Personal Care,Personal Care,Sudh Desi,Enabled
+OTM3,Curry Leaf Idli Podi - Natural,पचास ग्राम,SUDH1721023007194,70,70,10,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQyNw==,Curry Leaf Idli Podi - Natural,सौ ग्राम,SUDH1734789950595,135,140,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTM4,Toor Whole (with skin) - Natural,आधा किलो,SUDH1721023982916,95,95,9,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+OTM5,Green Chana - Natural,Twofifty Gm,SUDH1721024511499,45,45,42,250,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+OTQw,Ajwain/Carom seeds - Natural,सौ ग्राम,SUDH1721025454554,70,70,42,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+OTQx,Red Poha/Chura/Beaten Rice - Natural,आधा किलो,SUDH1721025561590,55,55,6,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+OTQz,Guntur Dry Red Chilli - Natural (Sun Dried),सौ ग्राम,SUDH1721025727,50,50,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTQ1,Byadagi Dry Red Chilli - Natural (Sun Dried),सौ ग्राम,SUDH1721026062,60,60,10,100,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTQ2,Nendran Banana - Natural,आधा किलो,SUDH1721033000560,70,70,2,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTUy,Himsagar Mangoes - Natural,एक किलो,SUDH1721397386432,190,200,1,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+OTU0,Sipiya Mangoes - Natural,एक किलो,SUDH1721398553555,220,250,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTU1,Sipiya Mangoes - Natural,दो किलो,SUDH1721398581873,400,500,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTU2,Amrapali Mangoes (Smaller) - Natural,एक किलो,1721404191,220,280,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTU3,Amrapali Mangoes (Smaller) - Natural,दो किलो,SUDH1721404184297,400,560,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTYy,A2 Milk Paneer - Traditionally Made., दो सौ ,SUDH1721797462,172,180,10,200,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTYz,A2 Milk Paneer - Traditionally Made., ढाई  सौ ,SUDH1721797463,215,225,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTY0,A2 Milk Paneer - Traditionally Made., तीन सौ ,SUDH1721797464,258,270,10,300,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTY2,A2 Milk Paneer - Traditionally Made.,"आधा किलो, ",SUDH1721797466,430,450,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTY3,A2 Milk Paneer - Traditionally Made., सौ ,SUDH1721797467,86,90,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTcx,A2 Milk Paneer - Traditionally Made.,एक किलो,SUDH1721797471,850,850,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+OTcy,Sipiya Mangoes - Natural.,एक किलो,SUDH1721797936,220,250,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTcz,Sipiya Mangoes - Natural.,दो किलो,SUDH1721797937,400,500,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTc0,Amrapali Mangoes (Smaller) - Natural.,एक किलो,SUDH1721797951,240,240,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTc1,Amrapali Mangoes (Smaller) - Natural.,दो किलो,SUDH1721797952,440,560,10,2,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+OTc2,Mathura Peda - (Rs25 refund on glass jar return), Made in Sugar,SUDH1756390640305,249,250,0,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+OTc3,Mathura Peda - (Rs25 refund on glass jar return), Made in Khand (Desi Sugar/Khand),SUDH1721797968,280,280,0,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+OTg2,Nakh/Naak Pear Fruit - Organic,आधा किलो,SUDH1728915933345,130,145,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM1MQ==,Nakh/Naak Pear Fruit - Organic,एक किलो,SUDH1728916024985,250,290,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+OTg4,Til (Sesame) Jaggery Laddoo - (Rs 30 refund on Glass jar return).,in Glass Jar,SUDH1748596057836,135,140,6,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+OTg5,"Dosa Batter - Natural (Stone Cold Press, Fermented).",एक किलो,SUDH1721893780,95,95,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Ready To Cook  - Tvarit,Sudh Desi,Enabled
+OTkw,"Dosa Batter - Natural (Stone Cold Press, Fermented).",साढ़े सात सौ ग्राम,SUDH1721893781,74,74,10,750,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Ready To Cook  - Tvarit,Sudh Desi,Enabled
+OTkx,"Dosa Batter - Natural (Stone Cold Press, Fermented).",आधा किलो,SUDH1721893782,50,50,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Ready To Cook  - Tvarit,Sudh Desi,Enabled
+OTk4,Sonam Brown Rice (Unpolished) - Native,दस किलो,SUDH1721894232,810,840,10,10,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+OTk5,Sonam Brown Rice (Unpolished) - Native,पाँच किलो ,SUDH1721894233,410,420,9,5,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTAwMA==,Sonam Brown Rice (Unpolished) - Native,एक किलो ,SUDH1721894234,84,84,9,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTAwMQ==,Sonam Brown Rice (Unpolished) - Native, ,SUDH1721894235,2000,2100,10,25,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTAwMg==,Masoor Daal - Natural.,आधा किलो,SUDH1721894849,98,98,10,500,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTAwMw==,Masoor Daal - Natural.,एक किलो,SUDH1721894850,190,190,10,1,kg,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTAwNA==,Toor (Arhar) Daal - Natural.,एक किलो,SUDH1721894907,250,250,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAwNQ==,Toor (Arhar) Daal - Natural.,आधा किलो ,SUDH1721894908,130,130,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAwNw==,Chana Daal - Natural.,आधा किलो=>,SUDH1721895058,80,80,60,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+MTAwOA==,Green Chana - Natural.,Twofifty Gm,SUDH1721895078,45,45,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAwOQ==,Desi Black Chana - Natural.,आधा किलो,SUDH1721895133,95,95,50,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTAxMA==,Desi Black Chana - Natural.,एक किलो,SUDH1721895134,180,180,10,1,kg,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTAxMw==,Kabuli Chana - Natural.,आधा किलो,SUDH1721895270,165,170,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAxNA==,Kabuli Chana - Natural.,एक किलो,SUDH1721895271,320,330,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAxNQ==,Cowpea - Natural.,आधा किलो,SUDH1721895310,90,90,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAxNg==,Cowpea - Natural.,एक किलो,SUDH1721895311,170,180,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAxNw==,Horse Gram Black - Natural,आधा किलो,SUDH1721895330,75,75,30,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTAyMQ==,Browntop Millet/Markra - Natural.,आधा किलो,SUDH1721895456,130,130,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAyMg==,Proso Millet/Chena - Natural.,आधा किलो,SUDH1758633718546,85,85,7,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+MTAyMw==,Desi Jaggery Bucket (Native Sugarcane) - Natural.,Soft Bucket (Special for Sweets),SUDH1721896250,175,180,993,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjEwMA==,Desi Jaggery Bucket (Native Sugarcane) - Natural.,Regular Use Bucket,SUDH1792766911527,165,170,10,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTAyOA==,Kalipatti Sapota Dry Flakes - Organic.,सौ ग्राम,SUDH1721896437,90,90,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAyOQ==,Kalipatti Sapota Milkshake/Sweetner Powder - Organic.,सौ ग्राम,SUDH1721896456,95,95,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTAzMg==,Agnihotra Turmeric Powder (Natural) - Sun Dried / Cold Pressed.,दो सौ =>,SUDH1721896637,110,120,10,200,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAzMw==,Agnihotra Turmeric Powder (Natural) - Sun Dried / Cold Pressed.,सौ ग्राम,SUDH1721896638,60,60,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAzNA==,Agnihotra Turmeric Powder (Natural) - Sun Dried / Cold Pressed.,आधा किलो,SUDH1721896639,260,300,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTAzNg==,Black Pepper - काली मिर्च.,तीस ग्राम,SUDH1721896681,30,30,10,30,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTAzNw==,Coriander/Dhaniya Powder - Lightly Roasted.,सौ ग्राम,SUDH1721896699,55,55,32,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTAzOQ==,Jeera (Cumin Seed) - जीरा.,सौ ग्राम,SUDH1721896906,88,88,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0MA==,Mustard Seed (Natural)., ,SUDH1721896929,70,70,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0MQ==,Til (Sesame Seed) - (Unpolished).,सौ ग्राम,SUDH1721896980,45,45,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0Mg==,Til (Sesame Seed) - (Unpolished)., ,SUDH1721896981,210,225,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0Mw==,Flax/Tisi/Agase seeds - Natural.,सौ ग्राम,SUDH1721897067,40,40,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0NA==,Methi (Fenugreek Seed) - मेथी.,सौ ग्राम ,SUDH1721897172,25,25,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0NQ==,Cardamom - इलाइची.,पच्चीस ग्राम,SUDH1721897186,63,63,10,25,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0Nw==,Cashew - Devgad (Traditional Chulha Used).,सौ ग्राम ,SUDH1721897356,130,130,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA0OA==,Kismis/Raisin (Flame Grapes) - Natural.,सौ ग्राम ,SUDH1721897370,55,55,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA0OQ==,Kismis/Raisin (Flame Grapes) - Natural., दो सौ,SUDH1721897371,105,110,10,200,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA1MA==,Kismis/Raisin (Flame Grapes) - Natural., आधा किलो,SUDH1721897372,260,275,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTA1MQ==,Groundnut Cake,एक किलो,SUDH1722080016985,60,60,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA1Mg==,Groundnut Cake, ,SUDH1722080043057,290,300,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA1NQ==,Aam Papad/Amawat (Sweet) - Homemade, बीस ग्राम,SUDH1722224973,20,20,10,20,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTA1Ng==,Aam Papad/Amawat (Sweet) - Homemade, ,SUDH1722224974,48,50,10,50,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTA1Nw==,Wheat/Gehun/Godi (Sharbati) - Natural,एक किलो,SUDH1722338653235,70,70,2,1,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTA1OA==,Wheat/Gehun/Godi (Sharbati) - Natural,पाँच किलो ,SUDH1722338818088,330,350,5,5,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTM0Ng==,Wheat/Gehun/Godi (Sharbati) - Natural,दो किलो ,SUDH1727619869080,135,140,8,2,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTA1OQ==,Set A2 Curd/Dahi (Refund on glass jar return).,ढाई सौ ग्राम - Rs.25 refund on glass jar return,SUDH1722491186,65,65,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTA2MA==,Set A2 Curd/Dahi (Refund on glass jar return).,  आधा किलो - Rs.30 refund on glass jar return,SUDH1722491187,110,110,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTA2NA==,Aam Papad/Amawat (Chatpata) - Homemade., बीस ग्राम,SUDH1722491606,20,20,10,20,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTA2NQ==,Aam Papad/Amawat (Chatpata) - Homemade., ,SUDH1722491607,48,50,10,50,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTA2OQ==,Langda (from UP) - Natural (3-4 days to Ripe),दो ,SUDH1722491745,355,370,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA3MA==,Langda (from UP) - Natural (3-4 days to Ripe),पाँच ,SUDH1722491746,850,925,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA3MQ==,Langda (from UP) - Natural (3-4 days to Ripe),एक ,SUDH1722491747,185,185,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTU3NA==,Langda (from UP) - Natural (3-4 days to Ripe),Ten Kilo  (DISCOUNTED),SUDH1751122520830,1750,1850,10,10,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTA4Mw==,Roasted Chana (In Salt) - Traditional,  ,SUDH1722607339615,75,75,18,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTEwMQ==,Moringa Powder/Drumstick leaves powder - Natural.,सौ ग्राम,SUDH1722839421,105,105,9,100,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTEwMw==,Urad Daal - All varieties.,Urad whole (with skin),SUDH1722840452,105,105,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEwNA==,Urad Daal - All varieties.,Urad split (with skin),SUDH1722840453,110,110,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEwNQ==,Urad Daal - All varieties.,Urad whole (without skin),SUDH1722840454,115,115,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEwNg==,Urad Daal - All varieties.,Urad split (without skin),SUDH1722840455,120,120,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEwNw==,Jayfal / Nutmeg - Freshly Sun Dried - Natural., पचास ,SUDH1722840538,90,90,10,50,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEwOQ==,Red Chilli Powder - Natural,दो सौ ,SUDH1722841073,120,120,20,200,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTExMw==,A2 Masala Paneer - Traditionally Made.,दो सौ,SUDH1722841166,192,192,10,200,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExNA==,A2 Masala Paneer - Traditionally Made., ढाई  सौ ,SUDH1722841167,240,240,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExNQ==,A2 Masala Paneer - Traditionally Made., तीन सौ ,SUDH1722841168,288,288,10,300,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExNg==,A2 Masala Paneer - Traditionally Made., चार सौ ,SUDH1722841169,384,384,10,400,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExNw==,A2 Masala Paneer - Traditionally Made.,आधा किलो,SUDH1722841170,480,480,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExOA==,A2 Masala Paneer - Traditionally Made., डेढ़ सौ,SUDH1722841171,144,144,10,150,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTExOQ==,A2 Masala Paneer - Traditionally Made.,सौ,SUDH1722841172,96,96,10,100,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dairy Products and Sweets - Tvarit,Sudh Desi,Enabled
+MTEyNA==,Sattu - Roasted Chana Flour - Natural.,आधा किलो,SUDH1722920995,155,160,10,500,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEyNQ==,Sattu - Roasted Chana Flour - Natural.,एक किलो,SUDH1722920996,300,320,10,1,kg,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTEyNg==,Sattu - Roasted Chana Flour - Natural., ,SUDH1722920997,80,80,10,250,gm,child_product,Tvarit (त्वरित)-Express 44 Mins Delivery,Dry Groceries - Tvarit,Sudh Desi,Enabled
+MTE0Mw==,Mixed Roasted Grains (Bhunja) - roasted in Salt,दो सौ,SUDH1723530757043,90,90,6,200,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTE0NA==,आटा Atta / Wheat Flour (Sona Moti) - Natural,एक किलो,SUDH1723651133649,145,145,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE0Nw==,Chinnur Rice (Aromatic/Long Grain) - Desi - Natural,दस किलो,SUDH1723726758,1250,1350,10,10,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE0OA==,Chinnur Rice (Aromatic/Long Grain) - Desi - Natural,पाँच किलो ,SUDH1723726759,650,675,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE0OQ==,Chinnur Rice (Aromatic/Long Grain) - Desi - Natural,एक किलो ,SUDH1723726760,135,135,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE1MA==,Jaggery lumps - Natural (UP),Block,SUDH1723805836398,85,85,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE1NA==,Jaggery lumps - Natural (UP),Powder,SUDH1723813350782,90,90,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE1Mg==,Amchur Powder - Organic,सौ ग्राम,SUDH1723806809798,80,80,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE1Mw==,Avarekai/Lilva Beans Seeds - Natural,दो सौ ग्राम,SUDH1723812478,65,65,10,200,gm,child_product,Not Used,Not Used,Sudh Desi,Enabled
+MTE1OQ==,Desi Purple Long Brinjal - Natural,आधा किलो ,SUDH1723947219,39,40,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE2OA==,Rasam Powder - By Shivaganga,सौ ग्राम,SUDH1724417825,75,75,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE3MA==,Wheat (Sona Moti) - Natural - High in Folic Acid,दो किलो ,SUDH1724506685144,265,270,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE3MQ==,Wheat (Sona Moti) - Natural - High in Folic Acid,एक किलो ,SUDH1724506686650,135,135,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE3NA==,Cranberry Beans - Natural,आधा किलो,SUDH1725008314090,80,80,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE3NQ==,Bhringraj Hibiscus Hair Oil - Natural, ,SUDH1725183559525,225,225,10,100,ml,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE4MQ==,Pomelo/Chakotha Fruit (Mahtab) - Natural,एक किलो,SUDH1725781448,60,60,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTE4NA==,Himalayan Rock Salt Powder,एक किलो,SUDH1725783251,95,95,26,1,kg,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTE4NQ==,Himalayan Rock Salt Crystal,एक किलो,SUDH1725783774044,92,95,12,1,kg,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTE4Ng==,Garam Masala,सौ ग्राम,SUDH1725784072052,90,90,10,100,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTE4OA==,Tamarind / इमली (Seedless) g,दो सौ ग्राम,SUDH1726059988,64,65,2,200,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTIwNQ==,Oyster Mushroom .,दो सौ,SUDH1726223860722,77,77,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTIyMw==,Ridge Gourd/Jhingi,450-550 gm,22010,49,50,0,500,gm,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+9,Broccoli  - Natural ,300-400 gm,22011,65,65,0,350,gm,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+MTIyOA==,Red Capsicum - Natural,ढाई सौ ,22012,65,65,0,250,gm,child_product,Veggies & Fruits,Salads,Sudh Desi,Enabled
+MTIyOQ==,Red Capsicum - Natural,आधा किलो,22013,125,130,2,500,gm,child_product,Veggies & Fruits,Salads,Sudh Desi,Enabled
+0x4r,Yellow Capsicum - Natural ,ढाई सौ ग्राम ,22014,69,70,0,250,gm,child_product,Veggies & Fruits,Salads,Sudh Desi,Enabled
+10,Yellow Capsicum - Natural ,450-550 gm,22015,125,130,2,500,gm,child_product,Veggies & Fruits,Salads,Sudh Desi,Enabled
+MTI0OA==,Bottle Gourd/Lauki (Desi) - Natural d,एक किलो,SUDH1733023332848,55,55,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTI1NQ==,Button Mushroom (weekly), ,SUDH1726224123708,65,64,10,1,Punnet,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTI2NA==,Azwain/Dodda Patra (Orageno) Leaves - Natural, ,SUDH1726403163,25,25,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+111,Papaya,950 - 1050 gm,22016,55,55,3,1,Piece,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+12,Sapota (Cricket Ball),950-1050gm,22017,105,110,0,1,kg,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+13,Sapota (Cricket Ball),450-550 gm,22018,55,55,0,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+14,Elephant Foot Yam - Natural,650-750gm,22019,85,90,1,700,gm,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+MTI3Mg==,Groundnut Chikki,एक पैक,SUDH1726409486794,45,45,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+15,Raw Banana (For Curry) - Natural,एक,22020,25,25,1,1,Piece,child_product,Veggies & Fruits,Vegetables,Sudh Desi,Enabled
+16,Thai Guava,450 - 550 gm,22021,75,80,6,500,gm,child_product,Veggies & Fruits,Fruits,Sudh Desi,Enabled
+MTI5NQ==,Seekakai powder - Organic,दो सौ ग्राम,SUDH1726668681,95,95,2,200,gm,child_product,Personal Care,Personal Care,Sudh Desi,Enabled
+MTI5Ng==,Ritha (Antwale) Powder - Organic,दो सौ ग्राम,SUDH1726668685,89,90,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTI5Nw==,Amla powder - Organic,दो सौ ग्राम,SUDH1726668753431,90,90,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTI5OA==,Chigare (Arappu) powder - Organic,दो सौ ग्राम,SUDH1726669284726,75,75,8,200,gm,child_product,Personal Care,Personal Care,Sudh Desi,Enabled
+MTI5OQ==,Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED),एक किलो,SUDH1726758669,295,320,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMwMA==,Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED),दो किलो ,SUDH1726758670,570,640,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMwMQ==,Royal Delicious Red Apple - Natural (From Manali) (DISCOUNTED),पाँच किलो (Heavy DISCOUNTED),SUDH1726758671,1350,1600,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMwMg==,Tisauri / Flaxseed Barri - Tradional from Bihar,दो सौ,SUDH1726811802709,75,75,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMwNQ==,Guava Safeda (White)., आधा किलो ,SUDH1726813840,54,55,100,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMwNg==,Guava Safeda (White)., एक किलो,SUDH1726813841,105,110,100,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMxMw==,Raw Groundnut - Natural (With Shell),आधा किलो,SUDH1726824163446,59,60,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMxNQ==,Sambhar Cucumber - Natural d,आधा किलो,SUDH1726824127,28,30,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMxNg==,Sambhar Cucumber - Natural d,एक किलो,SUDH1726824128,52,60,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMxOA==,Desi Amla (Star Gooseberry),Twofifty Gm,SUDH1726824485417,30,30,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMyMA==,Star Gooseberry - Amla Nati ,Twofifty Gm,SUDH1727014555,20,20,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTMyMQ==,Milky Mushroom,White,SUDH1727087772845,69,80,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM0OA==,Jaggery Granule (Candy size) - Agnihotra Homa Organic.,आधा किलो,SUDH1736066583220,98,98,10,500,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTM0OQ==,Jaggery Granule (Candy size) - Agnihotra Homa Organic.,एक किलो ,SUDH1736066581931,189,196,10,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTM1NA==,Multigrain आटा Atta/Wheat Flour (Sharbati 58-42 Ratio) - Natural,एक किलो ,SUDH1729259760686,110,110,8,1,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTM1Ng==,Raw Tamarind/इमली ,दो सौ ग्राम,SUDH1729755536991,20,20,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM1Nw==,Raw Tamarind/इमली ,आधा किलो,SUDH1729755346,50,50,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+Njc0,Chhath Puja - Complete Kit (40 items),-,SUDH1730528004606,2999,3100,10,1,Piece,simple_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM2MQ==,Yellow Whole Moong (Desi) - Natural,आधा किलो,SUDH1731312056,140,140,12,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTM2Ng==,Green Grapes - Natural d,एक किलो,SUDH1731922349245,270,290,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM2Nw==,Green Grapes - Natural d,आधा किलो,SUDH1731922350444,145,145,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM3NQ==,Lemon Pickle - Homemade,Rs. 25 refund with glass jar return,SUDH1732631590364,125,125,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTM5MA==,Rice Bhunja (Roasted in Salt) - Traditonal,दो सौ ,SUDH1732885787095,80,80,3,200,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTM5Mw==,Regular Paneer - Traditionally Made, दो सौ ,SUDH1732948779,130,130,10,200,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTM5NA==,Regular Paneer - Traditionally Made, ढाई  सौ ,SUDH1732948780,160,162,10,250,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTM5NQ==,Regular Paneer - Traditionally Made, तीन सौ ,SUDH1732948781,190,195,10,300,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTM5Ng==,Regular Paneer - Traditionally Made, चार सौ ,SUDH1732948782,252,260,10,400,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTM5Nw==,Regular Paneer - Traditionally Made,"आधा किलो, ",SUDH1732948783,315,325,10,500,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTM5OQ==,Regular Paneer - Traditionally Made,एक किलो,SUDH1732948785,630,650,10,1,kg,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MTQwMQ==,Palm Jaggery Liquid (Nolen/Jhola Gud) - From West Bengal, 700-800 gm,SUDH1733066499215,655,655,9,1,Piece,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTQwNQ==,Ramdana/Rajagira laddu - Homemade,250-300gms,SUDH1733408348623,160,170,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQwNg==,Chinese Cabbage - Natural (Tue-Fri), 600-700 gm,SUDH1733661474,49,50,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQwOA==,Sunflower Oil - Wooden Cold Press,एक लीटर (40 rs refund on Glass jar return),SUDH1733900976339,490,490,22,1,ltr,child_product,Groceries,Oils,Sudh Desi,Enabled
+MjEwNQ==,Sunflower Oil - Wooden Cold Press,30 rs refund on Glass jar return,SUDH1793199570329,255,255,31,500,ml,child_product,Groceries,Oils,Sudh Desi,Enabled
+MjExMw==,Sunflower Oil - Wooden Cold Press,पाँच लीटर ,SUDH1794491748493,2190,2250,4,5,ltr,child_product,Groceries,Oils,Sudh Desi,Enabled
+MTQxOA==,Chana Green Leaf/Saag - Natural., ,SUDH1734089790,64,65,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQyNA==,Dry Peanut / Groundnut - Natural,एक किलो,SUDH1734530702221,255,260,0,1,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTQyOA==,Tomato Pickle (Andhra Style) - Homemade,सौ ग्राम ,SUDH1734955755293,120,120,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQyOQ==,Amla Pickle (Andhra Style) - Homemade,सौ ग्राम ,SUDH1734955974675,120,120,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQzMQ==,Revdi (Til and Jaggery) - From Ujjain m,  (230 - 250 gm),SUDH1736066468792,142,145,10,240,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQzNQ==,Browntop Millet/Markra - Natural,आधा किलो,SUDH1735912062,130,130,1,500,gm,child_product,Groceries,Millets,Sudh Desi,Enabled
+MTQzNg==,Jowar/Sorghum/Rajamudi Millet - Natural,आधा किलो,SUDH1735983363913,70,70,4,500,gm,child_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+MTQ0MA==,Poha/Chura/Beaten Rice (Red and White) - Natural,Red Poha (Chura),SUDH1736065876,60,60,10,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTQ0MQ==,Poha/Chura/Beaten Rice (Red and White) - Natural,White Poha (Chura),SUDH1736065877,55,55,19,500,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTQ0Mw==,Jaggery Powder - Agnihotra Homa Organic.,आधा किलो ,SUDH1736066045,95,95,997,500,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ0NA==,Jaggery Powder - Agnihotra Homa Organic.,एक किलो ,SUDH1736066046,185,190,9992,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ0NQ==,Khajur (Patali) Gud (Dates Jaggery) .,750-780 gm approx,SUDH1736066068,595,600,10,700,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ0Ng==,Jaggery Granule (Candy size) - Agnihotra Homa Organic,आधा किलो,SUDH1736066396659,98,98,0,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTQ0Nw==,Jaggery Granule (Candy size) - Agnihotra Homa Organic,एक किलो ,SUDH1736066395609,189,196,6,1,kg,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTQ0OQ==,Revdi (Til and Jaggery) - From Ujjain,  (230 - 250 gm),SUDH1736066502828,142,145,10,240,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ1MA==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),   ढाई सौ ग्राम ,SUDH1736090704,229,240,997,250,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ1MQ==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),आधा किलो,SUDH1736090705,465,480,100,500,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ1Mg==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),एक किलो,SUDH1736090706,899,960,999,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ1Mw==,Nolen/Jhola Gud (Palm Liquid Jaggery) - (From West Bengal) f, 700-800 gm,SUDH1736493042,645,650,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ1NA==,Ragi - Natural,आधा किलो=>,SUDH1736523485326,40,40,3,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTQ1NQ==,Ragi - Natural,एक किलो=>,SUDH1736523483761,80,80,7,1,kg,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTQ1OQ==,Jaggery lumps - Natural (UP) .,Block,SUDH1736583667,85,90,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2MA==,Jaggery lumps - Natural (UP) .,Powder,SUDH1736583668,89,90,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2MQ==,Bajra Flour - Natural,आधा किलो,SUDH1736676873759,70,70,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2Mg==,Bajra Flour - Natural,एक किलो,SUDH1736676872514,140,140,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2NA==,Flame Grapes (Seedless) - Zero Residue .,एक किलो,SUDH1737015326,269,300,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2NQ==,Flame Grapes (Seedless) - Zero Residue .,दो किलो,SUDH1737015327,519,600,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ2Ng==,Strawberry - Certified Organic (Weekly),480-500 gm box,SUDH1737030648,449,470,10,485,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ4MA==,Tisi (Flaxseed) Jaggery Laddoo (Rs 30 refund on Glass jar return),In Glass Jar,SUDH1738159266311,149,150,997,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTQ4NA==,Avarekai/Lilva Beans Dried Seeds - Natural,White Seed,SUDH1738827567859,102,102,6,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTQ4OA==,Big Lemon (Gaja Nimma) - Natural,Twofifty Gm,SUDH1738853279,45,45,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ4OQ==,Big Lemon (Gaja Nimma) - Natural,आधा किलो,SUDH1738853280,85,85,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ5Ng==,Purslane (Gonni soppu), ,SUDH1739082567,30,30,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTQ5OA==,Hing (Whole) - (From Nepal), ,SUDH1793198745611,395,400,2,10,gm,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTQ5OQ==,Chia Seed - Natural,सौ ग्राम,SUDH1739282154044,65,65,9,100,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTUwMA==,Basil Seed - Natural,सौ ग्राम,SUDH1739282756339,88,88,24,100,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTUwNg==,Manik Chaman Green Grapes - Natural,एक किलो,SUDH1740054936,209,220,82,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTUwOA==,Manik Chaman Green Grapes - Natural,आधा किलो,SUDH1740054937,90,100,14,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTUxNA==,Payari / Hapus Mangoes - Natural (From Devgadh),छह ==> ,SUDH1743864428472,840,900,10,6,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTUxOQ==,Payari / Hapus Mangoes - Natural (From Devgadh),तीन ==> ,SUDH1743864426974,450,450,10,3,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTUyMQ==,  Safflower Oil (कुसुम तेल) - Cold Press,एक लीटर,SUDH1744103658,420,420,10,1,ltr,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTUyNg==,Sindura Mangoes - Natural,एक किलो,SUDH1746511314,150,160,25,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTUzNQ==,Kesar Mango,एक किलो ,SUDH1747729506,290,300,11,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU0OA==,Malda (Dudhia) Mango - Natural,एक किलो ,SUDH1748759019,265,300,9960,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU0OQ==,Malda (Dudhia) Mango - Natural,दो किलो ,SUDH1748759020,525,600,99990,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU1MA==,Malda (Dudhia) Mango - Natural,पाँच किलो,SUDH1748759021,1290,1500,99994,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU1Ng==,Black Wheat Atta/Wheat Flour - Natural,एक किलो ,SUDH1750085851757,155,155,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTU1OA==,Desi Mango Candy - (Malda Mango) - Chatpata,approx 40 gm,SUDH1750252920403,25,35,10,2,Piece,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU2MQ==,Desi Mango Candy - (Malda Mango) - Chatpata,Approx 100 gm,SUDH1750253007448,115,175,10,5,Piece,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU2Mg==,Desi Mango Candy - (Malda Mango) - Chatpata,Approx 100 gm,SUDH1750253007448,115,175,10,5,Piece,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU2Mw==,Sunaria (Athimadhuram) Mango - Natural ,एक किलो,SUDH1750258702340,95,105,10,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU2NQ==,Sunaria (Athimadhuram) Mango - Natural , दो किलो ,SUDH1750258704859,185,209,10,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU2Ng==,आटा Atta/Wheat Flour (Sriram) - Natural (Low Gluten),पाँच किलो ,SUDH1750427739390,445,460,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTU2Nw==,आटा Atta/Wheat Flour (Sriram) - Natural (Low Gluten),एक किलो ,SUDH1750427610,92,92,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTU2OA==,आटा Atta/Wheat Flour (Sriram) - Natural (Low Gluten),दो किलो ,SUDH1750427611,180,184,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTU4Mg==,Mango Desi Candy - (Malda Mango) - Chatpata.,approx 40 gm,SUDH1751610100,25,35,10,2,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTU4Mw==,Mango Desi Candy - (Malda Mango) - Chatpata.,Approx 100 gm,SUDH1751610101,115,175,10,5,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTU4NA==,Mango Desi Candy - (Malda Mango) - Chatpata.,Approx 100 gm,SUDH1751610102,115,175,10,5,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTU4NQ==,Mango Lassi - Real Mango Pulp (25 rs on Glass jar return),200 ml,SUDH1751901674107,95,115,18,200,ml,child_product,Ready to Eat,Drinks,Sudh Desi,Enabled
+MTU5MQ==,Malda (Bold Size) Mango - Natural (From UP),एक किलो ,SUDH1752299997,195,195,10,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU5Mg==,Malda (Bold Size) Mango - Natural (From UP),दो किलो ,SUDH1752299998,370,390,10,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU5Mw==,Malda (Bold Size) Mango - Natural (From UP),पाँच किलो,SUDH1752299999,920,925,10,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU5NA==,Malda (Bold Size) Mango - Natural (From UP),दस किलो (DISCOUNTED),SUDH1752300000,1780,1950,10,10,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTU5OQ==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED), दो सौ ,SUDH1752589526673,132,180,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwMA==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED), ढाई  सौ ,SUDH1752589525166,165,225,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwMQ==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED), तीन सौ ,SUDH1752589523515,198,270,10,300,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwMg==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED),"आधा किलो, ",SUDH1752589521948,330,450,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwMw==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED), सौ ,SUDH1752589520547,66,90,10,100,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwNA==,A2 Paneer (Bit Soft) - Good for Bhurji and Paratha (DISCOUNTED),एक किलो,SUDH1752589519278,650,900,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYwNQ==,Jamun Desi Candy - (Tree Ripen Jamun) - Chatpata,Approx 75 gm,SUDH1753280453034,49,65,10,75,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTYwOA==,Pear Fruit (Moti Dandi) - Natural (Tues-Fri),आधा किलो,SUDH1753335587,130,130,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYxMA==,Sukul Mango - Natural (From Bihar),एक किलो ,SUDH1753455163,190,195,10,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTYxMQ==,Sukul Mango - Natural (From Bihar),दो किलो ,SUDH1753455164,375,390,10,2,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTYxMg==,Sukul Mango - Natural (From Bihar),पाँच किलो,SUDH1753455165,930,975,10,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTYxMw==,Sukul Mango - Natural (From Bihar),दस किलो (DISCOUNTED),SUDH1753455166,1780,1950,10,10,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MTYxNA==,आटा Atta/Wheat Flour (Mukut) - Natural,पाँच किलो ,SUDH1753714241,445,460,10,5,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYxNQ==,आटा Atta/Wheat Flour (Mukut) - Natural,एक किलो ,SUDH1753714242,92,92,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYxNg==,आटा Atta/Wheat Flour (Mukut) - Natural,दो किलो ,SUDH1753714243,180,184,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYxNw==,Desi Mango Candy - (Malda Mango) - Chatpata .,approx 40 gm,SUDH1754209388654,25,35,10,2,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTYxOA==,Desi Mango Candy - (Malda Mango) - Chatpata .,Approx 100 gm,SUDH1754209390019,115,175,10,5,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTYxOQ==,Desi Mango Candy - (Malda Mango) - Chatpata .,Approx 100 gm,SUDH1754209391414,115,175,10,5,Piece,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTYyMA==,Amaranth/Rajgira/Ramdana Seeds - Natural,ढाई सौ ,SUDH1754729500272,70,70,19,250,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTYyMQ==,Sevai/Vermicelli (Wheat/Rice) - Natural,Made of Wheat,SUDH1754895231300,90,90,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYyMg==,Sevai/Vermicelli (Wheat/Rice) - Natural,Made of Rice,SUDH1754895310456,85,85,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYyNQ==,Khova Anarsa - From Bihar,Approx 450 gm,SUDH1755434565,545,570,10,450,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTYzNg==,Mango Leaves (Puja) (OFFER 1 rs),  ,SUDH1756216433421,1,25,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY0Mw==,Bamboo Shoot Pickle (North Style) - Homemade (made in Mustard Oil), ,SUDH1756625374711,150,160,13,225,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTY0OA==,Kanda (from Bihar) - Seasonal,एक किलो ,SUDH1757861158352,245,250,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY0OQ==,Kanda (from Bihar) - Seasonal,Two Kilo (DISCOUNTED),SUDH1757861240531,280,300,10,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY1MA==,Native Black Peas - Natural (Dried),आधा किलो=>,SUDH1758632382383,98,100,7,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
+MTY1Mg==,Native Corn Rava/Suji - Natural,आधा किलो,SUDH1758632703467,60,60,3,500,gm,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTY1Mw==,Kinnaur Apple - Natural (From Kashmir),एक किलो,SUDH1758722986,298,320,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY1Ng==,Wheatgrass - Natural (DISCOUNTED),चालिश ग्राम ,SUDH1760079962687,79,95,10,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY1OQ==,Jowar Pop/Bhunja (Roasted in Salt) - Traditonal,   ,SUDH1760626154,99,110,5,200,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTY2MQ==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),   ढाई सौ ग्राम ,SUDH1760661048270,229,240,100,250,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTY2Mg==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),आधा किलो,SUDH1760661051350,465,480,100,500,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTY2Mw==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),एक किलो,SUDH1760661054463,899,960,100,1,kg,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTkyOA==, Khova / Mawa - Dried Milk (A2 Milk) (Unsweetened),दो सौ ,SUDH1772528482033,189,192,100,200,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTY3Mg==,Banana Whole Bunch (Pre-Order till 24th night),4-6 kg,SUDH1760855639231,499,500,10,1,Piece,child_product,Chhath Puja,Chhath Puja,Sudh Desi,Enabled
+MTY3Mw==,Banana Whole Bunch (Pre-Order till 24th night),6-8 kg,SUDH1760855640364,699,700,10,1,Piece,child_product,Chhath Puja,Chhath Puja,Sudh Desi,Enabled
+MTY4MA==,Golden Delicious Apple ,आधा किलो ,SUDH1761831140340,139,150,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY4MQ==,Golden Delicious Apple ,एक किलो ,SUDH1761831197766,249,300,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY4OQ==,Sukul Mango Pickle (North Style) - Homemade (made in Mustard Oil),   ढाई सौ ग्राम ,SUDH1762667620521,189,200,25,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTY5MA==,Jujube Pickle/Mithi Ber ka Achar/Ber Fruit Sweet Pickle (North Style) - Homemade,   ढाई सौ ग्राम ,SUDH1762667636,155,155,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTY5NA==,Kismis/Raisin (Sun dried Manik Chaman Grapes) - Natural .,सौ ग्राम ,SUDH1763186352600,78,80,0,100,gm,child_product,Groceries,Dry Fruits,Sudh Desi,Enabled
+MTY5Nw==,Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return),   ढाई सौ,SUDH1763186708949,99,130,5,250,ml,child_product,Ready to Eat,Drinks,Sudh Desi,Enabled
+MTcwMA==,Himachal Pradesh Garlic - Natural ,दो सौ ग्राम,SUDH1763435865221,55,60,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcwMQ==,Kiwi (DISCOUNTED),आधा किलो ,SUDH1763643027493,199,210,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcwNQ==,Horsegram Sprouts,Moong Sprouts,SUDH1763991859,39,45,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcwNg==,Danthapala Oil - Natural (Reduces dandruff and flaky scalp),सौ ,SUDH1764142094129,165,185,9,100,ml,child_product,Personal Care,Personal Care,Sudh Desi,Enabled
+MTcwOA==,Subscribe Kanji Traditional Drink (Beetroot) - Natural (25 rs refund on glass jar return),   ढाई सौ,SUDH1764337851,75,130,10,250,ml,child_product,Ready to Eat,Drinks,Sudh Desi,Enabled
+MTcxMQ==,Desi Long Beans (Bihari Variety) - Natural,आधा किलो,SUDH1764688514,49,50,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcxMg==,Desi Long Beans (Bihari Variety) - Natural,एक किलो,SUDH1764688515,95,100,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcxMw==,Lisoda Pickle (North Style) - Homemade (made in Mustard Oil),   ढाई सौ ग्राम ,SUDH1765177283,195,200,5,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTcxNA==,Khesari Leaf/Saag (Indian Pea Green) - Natural, ,SUDH1765976771,64,65,10,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTcxNQ==,(Gidda) Red Boiled Rice (Unpolished) - Natural,एक किलो,SUDH1766044716,94,95,3,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTcyMQ==,Mysore Sanna (Unpolished) Rice - Natural,एक किलो ,SUDH1766045393,92,92,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTczNA==,Chilled - Desi Cow Raw A2 Milk (Milked within 5-12 hrs),आधा लीटर,SUDH1766502854,60,60,9999939,500,ml,child_product,A2 Milk,Chilled A2 Milk,Sudh Desi,Enabled
+MTczNQ==,Chilled - Desi Cow Raw A2 Milk (Milked within 5-12 hrs),एक लीटर ,SUDH1766502855,120,120,9999865,1,ltr,child_product,A2 Milk,Chilled A2 Milk,Sudh Desi,Enabled
+MTczNg==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return),In Glass Jar,SUDH1766557943068,165,170,10,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc1MA==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return),(in plastic cover),SUDH1767530403225,149,150,10,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc1MQ==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return),एक किलो (in Plastic Cover),SUDH1767530402348,595,600,10,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc0Ng==,Blueberries - Natural,130 gm approx,SUDH1767088830075,239,240,10,130,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc1Mg==,Special Gift Hamper (Til/Tisi/Tilisi Laddoo Combination) .,Gift Pack (in Glass jar) (Rs 30 refund on Glass jar return) .,SUDH1767531236,179,180,1000,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc1Mw==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return) .,In Glass Jar,SUDH1767531380,165,170,10,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc1NA==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return) .,(in plastic cover),SUDH1767531381,149,150,10,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc1NQ==,Tilisi Laddoos - Black Til (Sesame) and Tisi (Flaxseed) (Rs 30 Refund Glass Jar return) .,एक किलो (In Plastic Cover),SUDH1767531382,595,600,10,1,kg,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc1Ng==,Sukul Mango Pickle (North Style) - Homemade (made in Mustard Oil) .,   ढाई सौ ग्राम ,SUDH1767531871381,189,200,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc1Nw==,Bamboo Shoot Pickle (North Style) - Homemade (made in Mustard Oil) ., ,SUDH1767532034375,170,175,15,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc1OA==,Tisi (Flaxseed) Jaggery Laddoo (Rs 30 refund on Glass jar return) .,In Glass Jar,SUDH1767533301722,149,150,2,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc1OQ==,Tisi (Flaxseed) Jaggery Laddoo (Rs 30 refund on Glass jar return) .,in Plastic Cover,SUDH1767533304347,129,130,9,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc2MA==,Tisi (Flaxseed) Jaggery Laddoo (Rs 30 refund on Glass jar return) .,एक किलो (Heavy Discounted) (A Laddoo A Day),SUDH1767533306139,580,600,8,1,kg,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc2MQ==,Til (Sesame) Jaggery Laddoo (Rs 30 refund on Glass jar return). ,in Glass Jar - (Rs 30 refund on Glass jar return),SUDH1767533409,135,140,9998,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc2Mg==,Til (Sesame) Jaggery Laddoo (Rs 30 refund on Glass jar return). ,in Plastic Cover,SUDH1767533410,119,120,9999,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc2Mw==,Til (Sesame) Jaggery Laddoo (Rs 30 refund on Glass jar return). ,एक किलो (in Plastic Cover),SUDH1767533411,539,550,10000,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc2NQ==,Palm Jaggery Paste (Patali Gud) - From West Bengal.,750-780 gm approx,SUDH1767535393,595,600,10,700,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc2Nw==,Sea Salt,एक किलो,SUDH1767705033841,65,65,5,1,kg,child_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTc3MQ==,Millet Noodles (with Masala),Barnyard,SUDH1768130475,109,110,1,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc3Mg==,Millet Noodles (with Masala),Foxtail,SUDH1768130476,109,110,0,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTgwMQ==,Millet Noodles (with Masala),kodo,SUDH1727080033,109,110,1,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTgwMg==,Millet Noodles (with Masala),little,SUDH1722752232,109,110,4,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc3Mw==,Tilkut - From Bihar, आधा किलो ,SUDH1768138249835,284,285,10,500,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc3NA==,Katarni Chura/Poha (From Bhagalpur) .,आधा किलो,SUDH1768138297,149,150,7,500,gm,child_product,Groceries,Snacks,Sudh Desi,Enabled
+MTc3OA==,Millet Pasta (with Masala),Barnyard,SUDH1768143583424,115,115,1,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc3OQ==,Millet Pasta (with Masala),Foxtail,SUDH1768143585802,115,115,3,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc4MA==,Millet Pasta (with Masala),Little,SUDH1768143545880,115,115,2,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc4MQ==,Millet Pasta (with Masala),Kodo,SUDH1768143579750,115,115,5,200,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTc4Mg==,Black Til (Sesame) Jaggery Laddoo - (Rs 30 refund on Glass jar return),in Glass Jar,SUDH1768293324088,155,160,7,200,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTc4NQ==,Black Til (Sesame) Jaggery Laddoo - (Rs 30 refund on Glass jar return) .,in Glass Jar,SUDH1768293994684,155,160,10,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc4Ng==,Black Til (Sesame) Jaggery Laddoo - (Rs 30 refund on Glass jar return) .,in Plastic Cover,SUDH1768293996731,130,130,10,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc4Nw==,Black Til (Sesame) Jaggery Laddoo - (Rs 30 refund on Glass jar return) .,एक किलो (In Plastic Cover),SUDH1768293998358,550,650,10,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc4OA==,Til (Sesame Seed) - (Unpolished) .,सौ ग्राम,SUDH1768378433,45,45,79,100,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTc5MA==,Desi Red Peanut - Natural copy,आधा किलो,SUDH1768498069,110,110,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc5MQ==,Desi Red Peanut - Natural copy,एक किलो,SUDH1768498070,220,220,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTc5Mg==,Kronda (Crane Berry) Pickle (North Style) - Homemade (made in Mustard Oil),   ढाई सौ ग्राम ,SUDH1768914641,195,200,7,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTc5NQ==,Bangar Kaddi Rice (Semi-Polished) - Native,एक किलो ,SUDH1769088381954,95,95,10,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTc5OQ==,Black Rice (Unpolished) - Native,एक किलो ,SUDH1769090588414,149,150,9,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+ODgy,Neem Oil - Natural,-,SUDH1625925644747,109,110,6,1,ml,simple_product,Personal Care,Personal Care,Sudh Desi,Enabled
+MTgwMw==,Jaggery Powder - From Merath,आधा किलो ,SUDH1769437385,95,95,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgwNA==,Jaggery Powder - From Merath,एक किलो ,SUDH1769437386,185,190,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgwNQ==,Red Flat Beans / Avarai,आधा किलो ,SUDH1769758762986,59,60,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgwNg==,Palm Jaggery Liquid (Nolen/Jhola Gud) - From West Bengal., 700-800 gm,SUDH1769759508,645,650,10,1,Piece,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTgxMA==,Palm Jaggery Paste (Patali Gud) - From West Bengal,750-780 gm approx,SUDH1769944656,595,600,6,700,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTgxMQ==,Chalta Fruit (Elephant Apple) - From West Bengal,600-800 gm,SUDH1769945388365,89,90,10,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgxNA==,Amla Pickle - In-house made (10 Sept Onwards),Rs. 25 refund with glass jar return,SUDH1770210432816,155,155,11,200,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTgxNQ==,Millet Vermicelli (Shavige),Foxtail,SUDH1770210045963,99,100,2,180,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTgxNg==,Millet Vermicelli (Shavige),Kodo,SUDH1770210047244,99,100,3,180,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MjA5MQ==,Millet Vermicelli (Shavige),Little,SUDH1788413477671,99,100,3,180,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MjA5Ng==,Millet Vermicelli (Shavige),Barnyard ,SUDH1790572915113,99,100,4,180,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTgxNw==, Sugarcane Jaggery Paste - Soft and Grainy,आधा किलो,SUDH1770301765294,109,110,6,500,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTgxOA==,Keriya Pickle  (North Style) - Homemade (made in Mustard Oil) .,  ,SUDH1770560545454,169,170,1,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTgxOQ==,Amda Pickel (North Style) - Homemade (made in Mustard Oil) .,  ,SUDH1770560836836,169,170,5,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTgyMA==,Chalta Pickle (North Style) - Homemade (made in Mustard Oil) .,  ,SUDH1770561121697,169,170,10,250,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgyMQ==,Jackfruit Pickle (North Style) - Homemade (made in Mustard Oil) .,  ,SUDH1770561407440,169,170,0,250,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTgyNA==,Black Carrot - Natural ,  ,SUDH1770628904190,45,45,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgyNw==,Sonaka Green Grapes,आधा किलो,SUDH1770710388353,109,110,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgzNg==,Black Carrot - Natural  (Weekly),  ,SUDH1770810928,45,45,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTgzOQ==,Sonaka Green Grapes (Weekly),आधा किलो,SUDH1770811157,109,110,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg1OQ==,Manikchaman Green Grapes - Natural.,दो किलो,SUDH1770819967,419,440,8,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg2Nw==,Azwain/Dodda Patra (Orageno) Leaves - Natural (Weekly), ,SUDH1770821211,25,25,10,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg3Mw==,Wheatgrass - Natural (Tue-Fri),चालिश ग्राम ,SUDH1770822464266,79,95,6,50,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg3NA==,Flame Grapes (Seedless) - Zero Residue (Tue-Fri),एक किलो (DISCOUNTED),SUDH1770828636365,269,300,994,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg3NQ==,Flame Grapes (Seedless) - Zero Residue (Tue-Fri),आधा किलो ,SUDH1770828640780,149,150,9999,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg3Ng==,Flame Grapes (Seedless) - Zero Residue (Tue-Fri),दो किलो (DISCOUNTED),SUDH1770828645264,519,600,999,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg4OA==,Blueberries - (Tues-Fri),130 gm approx,SUDH1771135525,249,250,2,130,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg5MA==,Amla Murabba - In House Made  copy,ढाई सौ (25 rs refund on Glass jar),SUDH1771135924,145,145,10,250,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTg5Mw==,Kiwi (Tue-Fri) (DISCOUNTED),आधा किलो ,SUDH1771159051706,199,210,10,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg5NQ==,Butter Murukku ,   ,SUDH1771163586028,98,100,1,250,gm,child_product,Ready to Eat,Ready to Eat,Sudh Desi,Enabled
+MTg5Ng==,Manikchaman Green Grapes - Natural, एक किलो,SUDH1771401344,209,220,60,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg5Nw==,Manikchaman Green Grapes - Natural,दो किलो,SUDH1771401345,409,440,99,2,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTg5OQ==,Bottle Brinjal Purple - Natural,आधा किलो ,SUDH1783923795481,45,45,1,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTkxOA==,Baby Spinach (Tue-Fri),  ,SUDH1772091886,48,50,100,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTkyMQ==,"Urad Vada Batter - Natural (Stone Cold Press, Fermented)",एक किलो,SUDH1772194893767,189,190,10,1,kg,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTkyMg==,"Urad Vada Batter - Natural (Stone Cold Press, Fermented)",साढ़े सात सौ ग्राम,SUDH1772194889627,139,143,10,750,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTkyMw==,"Urad Vada Batter - Natural (Stone Cold Press, Fermented)",आधा किलो,SUDH1772194898199,94,95,10,500,gm,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTkyNA==,Musk Melon Striped - Natural (semi-ripe) (Tue-Fri) ,700gm to 900gm,SUDH1772358653804,69,70,10,1,kg,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTkyNQ==,Jaggery Granules - Agnihotra Homa Organic.,आधा किलो,SUDH1772416181,98,98,0,500,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTkyNg==,Jaggery Granules - Agnihotra Homa Organic.,एक किलो ,SUDH1772416182,189,196,9,1,kg,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MTk0Mw==,Black Grapes - Natural,आधा किलो,SUDH1772777751,110,110,0,500,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk0NA==,Giloy/Amrutha Balli - Natural,सौ ग्राम,SUDH1772780816,20,30,3,1,Bundle,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk2NA==,Musk Melon,600-700 gm,SUDH1773483461,35,35,0,1,Piece,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk5Ng==,Rashbhari/Golden Berries/Cape Gooseberry - Natural (Weekly),   ,SUDH1775451825,145,150,9,200,gm,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MTk5Nw==,Bael Fruit Drink (DISCOUNTED) - (25 rs refund on glass jar return),ढाई सौ,SUDH1775658967,75,85,104,250,ml,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MjAyNA==,Masala A2 Buttermilk - Bilona Vedic Method.,40 rs Refund on Glass jar return,SUDH1777817658,139,140,1000,1,ltr,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjAyNQ==,Masala A2 Buttermilk - Bilona Vedic Method.,30 rs Refund on Glass jar return,SUDH1777817659,80,80,1000,500,ml,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjAyNg==,Masala A2 Buttermilk - Bilona Vedic Method..,40 rs Refund on Glass jar return,SUDH1777817856,120,120,999,1,ltr,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjAyNw==,Masala A2 Buttermilk - Bilona Vedic Method..,30 rs Refund on Glass jar return,SUDH1777817857,70,70,1000,500,ml,child_product,Not Used,Not Used,Not Used Brand,Enabled
+MjAyOQ==,KalaNamak (Buddha) Rice - Agnihotra Homa Organic,एक किलो,SUDH1778996361743,249,270,0,1,kg,child_product,Groceries,Rice,Sudh Desi,Enabled
+MTAyMg==,Bangar Kaddi Rice Flour - Natural,-,SUDH1779931547277,65,59,7,1,gm,simple_product,Groceries,Flours,Sudh Desi,Enabled
+MjAzNQ==,Rasalu (390 rs/5kg),एक किलो ,SUDH1781165319,120,180,93,1,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MjAzNw==,Rasalu (390 rs/5kg),पाँच किलो,SUDH1781165321,350,900,8,5,kg,child_product,Mangoes,Mango,Sudh Desi,Enabled
+MjA0MQ==,Coco Delights: Idli & Dosa Batter with Raw Coconut ,Dosa Batter ,SUDH1782890445521,129,140,15,1,kg,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MjA0Mg==,Coco Delights: Idli & Dosa Batter with Raw Coconut ,Idli Batter ,SUDH1782890487937,139,150,9,1,kg,child_product,Ready to Cook,Ready To Cook,Sudh Desi,Enabled
+MTAyOQ==,Milk Test,-,SUDH1783496326310,1,1,10,1,ml,simple_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA0OQ==,Sidr Honey (Premium) , ,SUDH1784006136475,169,175,0,100,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MjA1MQ==,Sidr Honey (Premium) , ,SUDH1784006059414,699,725,2,700,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MjA1Mg==,Sidr Honey (Premium) , ,SUDH1784019313325,405,425,1,400,gm,child_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MjA1Mw==,Roasted Katarni Poha (Roasted in Salt),दो सौ ,SUDH1784037141,80,80,2,200,gm,child_product,Ready to Eat,On-Demand Made - (2-Day Delivery),Sudh Desi,Enabled
+MTAzNA==,"Coconut Hair Oil with Rosemary, Brahmi & Curry Leaves",-,SUDH1784354229381,95,100,18,1,ml,simple_product,Personal Care,Personal Care,Sudh Desi,Enabled
+MjA1OQ==,Green Chilli Pickle (North Style) - (Made in Mustard Oil), ,SUDH1784901302205,90,90,0,150,gm,child_product,Ready to Eat,Pickles,Sudh Desi,Enabled
+MTA0Mw==,Bay Leaf / Tej Patta (Pulav Leaf) – Premium Dried | Natural & Aromatic,-,SUDH1785833750258,29,35,21,1,gm,simple_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+17,Malbar Spinach  - Natural,-,22022,26,29,102,1,Bundle,simple_product,Veggies & Fruits,Leafy Vegetables,Sudh Desi,Enabled
+MTA0Nw==,Veggie Basket – Fresh Everyday Vegetables (Small),-,SUDH1786360356782,499,525,2,1,kg,simple_product,Fresh Baskets,Combo Baskets ,Sudh Desi,Enabled
+MTA0OA==,"Fresh Family Combo Basket – Fruits, Veggies & Greens (Medium)",-,SUDH1786367072951,999,1050,5,1,kg,simple_product,Fresh Baskets,Combo Baskets ,Sudh Desi,Enabled
+18,Fresh Bay Leaf / Tej Patta (Pulav Leaf),-,22023,35,35,2,1,gm,simple_product,Veggies & Fruits,Leafy Vegetables,Sudh Desi,Enabled
+MTA1MA==,Fruit Basket – Fresh Everyday & Seasonal Fruits (Medium),-,SUDH1786514449850,799,880,4,1,kg,simple_product,Fresh Baskets,Combo Baskets ,Sudh Desi,Enabled
+MjA2Mw==,Buffalo Milk Paneer -Traditional , ,SUDH1786881939671,149,160,9999965,200,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA2NA==,Buffalo Milk Paneer -Traditional , ,SUDH1786882132011,189,200,99999,250,250gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA2NQ==,Buffalo Milk Paneer -Traditional , ,SUDH1786882264575,229,240,99993,300,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA2Ng==,Buffalo Milk Paneer -Traditional , ,SUDH1786882401573,379,400,9994,500,gm,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA2Nw==,Buffalo Milk Paneer -Traditional ,(Discounted),SUDH1786882485447,769,800,10000,1,kg,child_product,Dairy Products,All Products,Sudh Desi,Enabled
+MjA2OA==,Rava Laddu - Traditional ,Rs.30 refund on glass jar return,SUDH1787083477372,175,195,2,250,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjA2OQ==,Ragi Laddu - Traditional,Rs.30 refund on glass jar return,SUDH1787083885601,175,195,12,250,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjA3MA==,Coconut Jaggery Laddu - Traditional  ,Rs.30 refund on glass jar return,SUDH1787084474372,195,200,8,250,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjA3MQ==,Coconut Laddu - Traditional ,Rs.30 refund on glass jar return,SUDH1787085112223,175,195,1,250,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjA3Mg==,Buffalo Fresh A2 Milk (भैंस का दूध),आधा लीटर - Half Liter,SUDH1787210809555,65,65,9998334,500,ml,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MjA3Mw==,Buffalo Fresh A2 Milk (भैंस का दूध),एक लीटर - One Liter,SUDH1787210808550,130,130,9999546,1,ltr,child_product,A2 Milk,Fresh A2 Milk,Sudh Desi,Enabled
+MjA4NQ==,Chilled - Buffalo A2 Milk (भैंस का दूध) (Milked within 5-12 hrs),आधा लीटर,SUDH1787211838,65,65,9998289,500,ml,child_product,A2 Milk,Chilled A2 Milk,Sudh Desi,Enabled
+MjA4Ng==,Chilled - Buffalo A2 Milk (भैंस का दूध) (Milked within 5-12 hrs),एक लीटर,SUDH1787211839,130,130,9999558,1,ltr,child_product,A2 Milk,Chilled A2 Milk,Sudh Desi,Enabled
+MjA4OQ==,"Khapli Balance Atta (Khapli Wheat, Jau/Barley, Brown Chana)",एक किलो ,SUDH1787472709394,165,165,11,1,kg,child_product,Groceries,Flours,Sudh Desi,Enabled
+MTA2MQ==,Roasted Jowar Jaggery Laddoo (30 rs glass jar Refund),-,SUDH1788180043939,99,100,5,1,gm,simple_product,Festival Special,Festival,Sudh Desi,Enabled
+MTA2Mg==,Veggie Basket – Fresh Everyday Vegetables (Small) copy,-,SUDH1788244903,499,525,3,1,kg,simple_product,Fresh Baskets,Combo Baskets ,Sudh Desi,Enabled
+MTA2Mw==,Organic jaggery from Mandya,-,SUDH1789813927191,129,130,4,1,kg,simple_product,Groceries,Sweeteners,Sudh Desi,Enabled
+MTA2NA==,Black Sesame Seed (Kala TIL),-,SUDH1790322936480,49,50,103,1,gm,simple_product,Groceries,Spices-Masala,Sudh Desi,Enabled
+MTA2Nw==,Kushi Kerao (  Kushiya Matar) From Bihar ,-,SUDH1790832291453,160,200,26,1,gm,simple_product,Groceries,Daals (Lentils),Sudh Desi,Enabled
+MTA2OA==,Maize Flour (Whole Corn Flour/Makki Atta) - Natural ,-,SUDH1791031600862,75,80,6,1,gm,simple_product,Groceries,Flours,Sudh Desi,Enabled
+MjExMA==,A2 Milk Peda Burfi - (Rs25 refund on glass jar return), Made in Khand (Desi Sugar/Khand),SUDH1794039643,280,280,1,200,gm,child_product,Festival Special,Festival,Sudh Desi,Enabled
+MjExNQ==,Barley (Jau without Husk) - Natural,आधा किलो=>,SUDH1795339719,80,80,10,500,gm,child_product,Groceries,Grains-Pulses,Sudh Desi,Enabled
